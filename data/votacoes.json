@@ -123267,1040 +123267,6 @@
   "conferencia": "ok"
  },
  {
-  "processo": null,
-  "assunto": "1) Votação das atas constantes da Pauta da 62ª Sessão Ordinária Ata Legal e Anais da 58ª Sessão Ordinária realizada em 22 de outubro de 2026 Ata Legal e Anais da 59ª Sessão Ordinária realizada em 27 de outubro de 2026 Ata Legal e Anais da 60ª Sessão Ordinária realizada em 27 de outubro de 2026",
-  "resultado": "Aprovadas por unanimidade",
-  "totais_pdf": {
-   "presentes": 19,
-   "favoraveis": 18,
-   "contrarios": 0,
-   "abstencoes": 0
-  },
-  "secreta": false,
-  "votos": {
-   "Carlos Abranches": {
-    "status": "Favorável",
-    "parlamentarID": 250
-   },
-   "Renato Santiago": {
-    "status": "Favorável",
-    "parlamentarID": 245
-   },
-   "Claudio Apolinario": {
-    "status": "Favorável",
-    "parlamentarID": 252
-   },
-   "Roberto Chagas": {
-    "status": "Favorável",
-    "parlamentarID": 240
-   },
-   "Fabião Zagueiro": {
-    "status": "Favorável",
-    "parlamentarID": 247
-   },
-   "Roberto do Eleven": {
-    "status": "Presidente",
-    "parlamentarID": 234
-   },
-   "Fernando Petiti": {
-    "status": "Favorável",
-    "parlamentarID": 40
-   },
-   "Rogério da Acasem": {
-    "status": "Favorável",
-    "parlamentarID": 249
-   },
-   "Gilson Campos": {
-    "status": "Favorável",
-    "parlamentarID": 253
-   },
-   "Senna": {
-    "status": "Favorável",
-    "parlamentarID": 254
-   },
-   "Juliana Fraga": {
-    "status": "Favorável",
-    "parlamentarID": 43
-   },
-   "Sérgio Camargo": {
-    "status": "Favorável",
-    "parlamentarID": 52
-   },
-   "Lino Bispo": {
-    "status": "Favorável",
-    "parlamentarID": 45
-   },
-   "Sidney Campos": {
-    "status": "Favorável",
-    "parlamentarID": 251
-   },
-   "Marcão da Academia": {
-    "status": "Favorável",
-    "parlamentarID": 47
-   },
-   "Thomaz Henrique": {
-    "status": "Favorável",
-    "parlamentarID": 239
-   },
-   "Marcelo Garcia": {
-    "status": "Favorável",
-    "parlamentarID": 244
-   },
-   "Zé Luis": {
-    "status": "Favorável",
-    "parlamentarID": 237
-   },
-   "Milton Vieira Filho": {
-    "status": "Favorável",
-    "parlamentarID": 242
-   }
-  },
-  "sessao_id": 2657,
-  "sessao_data": "10/11/2026",
-  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2657/sessao_2657_20261111165442881_6d0ee904.pdf?identificador=30003A005300",
-  "conferencia": "ok"
- },
- {
-  "processo": null,
-  "assunto": "2) Requerimento nº 4162/2026 - Autoria: Ver. Sérgio Camargo Requer à Prefeitura Municipal informações sobre o Credenciamento nº 003/SS/2026, destinado à contratação de empresas para prestação de serviços de enfermagem na Atenção Primária à Saúde, abrangendo sua fundamentação, dimensionamento de pessoal, custos, critérios de contratação e mecanismos de fiscalização.",
-  "resultado": "Rejeitado",
-  "totais_pdf": {
-   "presentes": 19,
-   "favoraveis": 8,
-   "contrarios": 10,
-   "abstencoes": 0
-  },
-  "secreta": false,
-  "votos": {
-   "Carlos Abranches": {
-    "status": "Favorável",
-    "parlamentarID": 250
-   },
-   "Renato Santiago": {
-    "status": "Contrário",
-    "parlamentarID": 245
-   },
-   "Claudio Apolinario": {
-    "status": "Contrário",
-    "parlamentarID": 252
-   },
-   "Roberto Chagas": {
-    "status": "Favorável",
-    "parlamentarID": 240
-   },
-   "Fabião Zagueiro": {
-    "status": "Contrário",
-    "parlamentarID": 247
-   },
-   "Roberto do Eleven": {
-    "status": "Presidente",
-    "parlamentarID": 234
-   },
-   "Fernando Petiti": {
-    "status": "Favorável",
-    "parlamentarID": 40
-   },
-   "Rogério da Acasem": {
-    "status": "Contrário",
-    "parlamentarID": 249
-   },
-   "Gilson Campos": {
-    "status": "Contrário",
-    "parlamentarID": 253
-   },
-   "Senna": {
-    "status": "Favorável",
-    "parlamentarID": 254
-   },
-   "Juliana Fraga": {
-    "status": "Favorável",
-    "parlamentarID": 43
-   },
-   "Sérgio Camargo": {
-    "status": "Favorável",
-    "parlamentarID": 52
-   },
-   "Lino Bispo": {
-    "status": "Favorável",
-    "parlamentarID": 45
-   },
-   "Sidney Campos": {
-    "status": "Contrário",
-    "parlamentarID": 251
-   },
-   "Marcão da Academia": {
-    "status": "Contrário",
-    "parlamentarID": 47
-   },
-   "Thomaz Henrique": {
-    "status": "Favorável",
-    "parlamentarID": 239
-   },
-   "Marcelo Garcia": {
-    "status": "Contrário",
-    "parlamentarID": 244
-   },
-   "Zé Luis": {
-    "status": "Contrário",
-    "parlamentarID": 237
-   },
-   "Milton Vieira Filho": {
-    "status": "Contrário",
-    "parlamentarID": 242
-   }
-  },
-  "sessao_id": 2657,
-  "sessao_data": "10/11/2026",
-  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2657/sessao_2657_20261111165442881_6d0ee904.pdf?identificador=30003A005300",
-  "conferencia": "ok"
- },
- {
-  "processo": null,
-  "assunto": "3) Requerimento nº 4177/2026 - Autoria: Ver. Carlos Abranches Requer à Prefeitura Municipal informações sobre a regularidade da construção de estrutura destinada à instalação de antena de telefonia celular na Rua Jayme Pinto da Cunha, nº 41, no bairro Parque Residencial Flamboyant.",
-  "resultado": "Rejeitado",
-  "totais_pdf": {
-   "presentes": 19,
-   "favoraveis": 5,
-   "contrarios": 13,
-   "abstencoes": 0
-  },
-  "secreta": false,
-  "votos": {
-   "Carlos Abranches": {
-    "status": "Favorável",
-    "parlamentarID": 250
-   },
-   "Renato Santiago": {
-    "status": "Contrário",
-    "parlamentarID": 245
-   },
-   "Claudio Apolinario": {
-    "status": "Contrário",
-    "parlamentarID": 252
-   },
-   "Roberto Chagas": {
-    "status": "Contrário",
-    "parlamentarID": 240
-   },
-   "Fabião Zagueiro": {
-    "status": "Contrário",
-    "parlamentarID": 247
-   },
-   "Roberto do Eleven": {
-    "status": "Presidente",
-    "parlamentarID": 234
-   },
-   "Fernando Petiti": {
-    "status": "Favorável",
-    "parlamentarID": 40
-   },
-   "Rogério da Acasem": {
-    "status": "Contrário",
-    "parlamentarID": 249
-   },
-   "Gilson Campos": {
-    "status": "Contrário",
-    "parlamentarID": 253
-   },
-   "Senna": {
-    "status": "Contrário",
-    "parlamentarID": 254
-   },
-   "Juliana Fraga": {
-    "status": "Favorável",
-    "parlamentarID": 43
-   },
-   "Sérgio Camargo": {
-    "status": "Favorável",
-    "parlamentarID": 52
-   },
-   "Lino Bispo": {
-    "status": "Contrário",
-    "parlamentarID": 45
-   },
-   "Sidney Campos": {
-    "status": "Contrário",
-    "parlamentarID": 251
-   },
-   "Marcão da Academia": {
-    "status": "Contrário",
-    "parlamentarID": 47
-   },
-   "Thomaz Henrique": {
-    "status": "Favorável",
-    "parlamentarID": 239
-   },
-   "Marcelo Garcia": {
-    "status": "Contrário",
-    "parlamentarID": 244
-   },
-   "Zé Luis": {
-    "status": "Contrário",
-    "parlamentarID": 237
-   },
-   "Milton Vieira Filho": {
-    "status": "Contrário",
-    "parlamentarID": 242
-   }
-  },
-  "sessao_id": 2657,
-  "sessao_data": "10/11/2026",
-  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2657/sessao_2657_20261111165442881_6d0ee904.pdf?identificador=30003A005300",
-  "conferencia": "ok"
- },
- {
-  "processo": null,
-  "assunto": "4) Requerimento nº 4179/2026 - Autoria: Ver. Carlos Abranches Requer à Prefeitura Municipal informações sobre a regularidade das obras de reforma, o licenciamento e a atividade comercial prevista para o imóvel localizado na Avenida Barão do Rio Branco, nº 98, no bairro Jardim Esplanada.",
-  "resultado": "Rejeitado",
-  "totais_pdf": {
-   "presentes": 19,
-   "favoraveis": 5,
-   "contrarios": 13,
-   "abstencoes": 0
-  },
-  "secreta": false,
-  "votos": {
-   "Carlos Abranches": {
-    "status": "Favorável",
-    "parlamentarID": 250
-   },
-   "Renato Santiago": {
-    "status": "Contrário",
-    "parlamentarID": 245
-   },
-   "Claudio Apolinario": {
-    "status": "Contrário",
-    "parlamentarID": 252
-   },
-   "Roberto Chagas": {
-    "status": "Contrário",
-    "parlamentarID": 240
-   },
-   "Fabião Zagueiro": {
-    "status": "Contrário",
-    "parlamentarID": 247
-   },
-   "Roberto do Eleven": {
-    "status": "Presidente",
-    "parlamentarID": 234
-   },
-   "Fernando Petiti": {
-    "status": "Favorável",
-    "parlamentarID": 40
-   },
-   "Rogério da Acasem": {
-    "status": "Contrário",
-    "parlamentarID": 249
-   },
-   "Gilson Campos": {
-    "status": "Contrário",
-    "parlamentarID": 253
-   },
-   "Senna": {
-    "status": "Contrário",
-    "parlamentarID": 254
-   },
-   "Juliana Fraga": {
-    "status": "Favorável",
-    "parlamentarID": 43
-   },
-   "Sérgio Camargo": {
-    "status": "Favorável",
-    "parlamentarID": 52
-   },
-   "Lino Bispo": {
-    "status": "Contrário",
-    "parlamentarID": 45
-   },
-   "Sidney Campos": {
-    "status": "Contrário",
-    "parlamentarID": 251
-   },
-   "Marcão da Academia": {
-    "status": "Contrário",
-    "parlamentarID": 47
-   },
-   "Thomaz Henrique": {
-    "status": "Favorável",
-    "parlamentarID": 239
-   },
-   "Marcelo Garcia": {
-    "status": "Contrário",
-    "parlamentarID": 244
-   },
-   "Zé Luis": {
-    "status": "Contrário",
-    "parlamentarID": 237
-   },
-   "Milton Vieira Filho": {
-    "status": "Contrário",
-    "parlamentarID": 242
-   }
-  },
-  "sessao_id": 2657,
-  "sessao_data": "10/11/2026",
-  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2657/sessao_2657_20261111165442881_6d0ee904.pdf?identificador=30003A005300",
-  "conferencia": "ok"
- },
- {
-  "processo": null,
-  "assunto": "5) Requerimento nº 4182/2026 - Autoria: Ver. Carlos Abranches Requer à Prefeitura Municipal informações acerca da ausência de transporte público no bairro Rio Comprido.",
-  "resultado": "Rejeitado",
-  "totais_pdf": {
-   "presentes": 19,
-   "favoraveis": 5,
-   "contrarios": 13,
-   "abstencoes": 0
-  },
-  "secreta": false,
-  "votos": {
-   "Carlos Abranches": {
-    "status": "Favorável",
-    "parlamentarID": 250
-   },
-   "Renato Santiago": {
-    "status": "Contrário",
-    "parlamentarID": 245
-   },
-   "Claudio Apolinario": {
-    "status": "Contrário",
-    "parlamentarID": 252
-   },
-   "Roberto Chagas": {
-    "status": "Contrário",
-    "parlamentarID": 240
-   },
-   "Fabião Zagueiro": {
-    "status": "Contrário",
-    "parlamentarID": 247
-   },
-   "Roberto do Eleven": {
-    "status": "Presidente",
-    "parlamentarID": 234
-   },
-   "Fernando Petiti": {
-    "status": "Favorável",
-    "parlamentarID": 40
-   },
-   "Rogério da Acasem": {
-    "status": "Contrário",
-    "parlamentarID": 249
-   },
-   "Gilson Campos": {
-    "status": "Contrário",
-    "parlamentarID": 253
-   },
-   "Senna": {
-    "status": "Contrário",
-    "parlamentarID": 254
-   },
-   "Juliana Fraga": {
-    "status": "Favorável",
-    "parlamentarID": 43
-   },
-   "Sérgio Camargo": {
-    "status": "Favorável",
-    "parlamentarID": 52
-   },
-   "Lino Bispo": {
-    "status": "Contrário",
-    "parlamentarID": 45
-   },
-   "Sidney Campos": {
-    "status": "Contrário",
-    "parlamentarID": 251
-   },
-   "Marcão da Academia": {
-    "status": "Contrário",
-    "parlamentarID": 47
-   },
-   "Thomaz Henrique": {
-    "status": "Favorável",
-    "parlamentarID": 239
-   },
-   "Marcelo Garcia": {
-    "status": "Contrário",
-    "parlamentarID": 244
-   },
-   "Zé Luis": {
-    "status": "Contrário",
-    "parlamentarID": 237
-   },
-   "Milton Vieira Filho": {
-    "status": "Contrário",
-    "parlamentarID": 242
-   }
-  },
-  "sessao_id": 2657,
-  "sessao_data": "10/11/2026",
-  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2657/sessao_2657_20261111165442881_6d0ee904.pdf?identificador=30003A005300",
-  "conferencia": "ok"
- },
- {
-  "processo": null,
-  "assunto": "6) Requerimento nº 4197/2026 - Autoria: Ver.ª Juliana Fraga Requer à Prefeitura Municipal informações sobre o possível impacto da instituição do piso salarial dos profissionais de apoio da educação na rede municipal.",
-  "resultado": "Rejeitado",
-  "totais_pdf": {
-   "presentes": 19,
-   "favoraveis": 5,
-   "contrarios": 13,
-   "abstencoes": 0
-  },
-  "secreta": false,
-  "votos": {
-   "Carlos Abranches": {
-    "status": "Favorável",
-    "parlamentarID": 250
-   },
-   "Renato Santiago": {
-    "status": "Contrário",
-    "parlamentarID": 245
-   },
-   "Claudio Apolinario": {
-    "status": "Contrário",
-    "parlamentarID": 252
-   },
-   "Roberto Chagas": {
-    "status": "Contrário",
-    "parlamentarID": 240
-   },
-   "Fabião Zagueiro": {
-    "status": "Contrário",
-    "parlamentarID": 247
-   },
-   "Roberto do Eleven": {
-    "status": "Presidente",
-    "parlamentarID": 234
-   },
-   "Fernando Petiti": {
-    "status": "Favorável",
-    "parlamentarID": 40
-   },
-   "Rogério da Acasem": {
-    "status": "Contrário",
-    "parlamentarID": 249
-   },
-   "Gilson Campos": {
-    "status": "Contrário",
-    "parlamentarID": 253
-   },
-   "Senna": {
-    "status": "Contrário",
-    "parlamentarID": 254
-   },
-   "Juliana Fraga": {
-    "status": "Favorável",
-    "parlamentarID": 43
-   },
-   "Sérgio Camargo": {
-    "status": "Favorável",
-    "parlamentarID": 52
-   },
-   "Lino Bispo": {
-    "status": "Contrário",
-    "parlamentarID": 45
-   },
-   "Sidney Campos": {
-    "status": "Contrário",
-    "parlamentarID": 251
-   },
-   "Marcão da Academia": {
-    "status": "Contrário",
-    "parlamentarID": 47
-   },
-   "Thomaz Henrique": {
-    "status": "Favorável",
-    "parlamentarID": 239
-   },
-   "Marcelo Garcia": {
-    "status": "Contrário",
-    "parlamentarID": 244
-   },
-   "Zé Luis": {
-    "status": "Contrário",
-    "parlamentarID": 237
-   },
-   "Milton Vieira Filho": {
-    "status": "Contrário",
-    "parlamentarID": 242
-   }
-  },
-  "sessao_id": 2657,
-  "sessao_data": "10/11/2026",
-  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2657/sessao_2657_20261111165442881_6d0ee904.pdf?identificador=30003A005300",
-  "conferencia": "ok"
- },
- {
-  "processo": null,
-  "assunto": "7) Requerimento nº 4218/2026 - Autoria: Ver.ª Juliana Fraga Requer à Prefeitura Municipal informações sobre o atendimento municipal de educação infantil em 2026.",
-  "resultado": "Rejeitado",
-  "totais_pdf": {
-   "presentes": 19,
-   "favoraveis": 5,
-   "contrarios": 13,
-   "abstencoes": 0
-  },
-  "secreta": false,
-  "votos": {
-   "Carlos Abranches": {
-    "status": "Favorável",
-    "parlamentarID": 250
-   },
-   "Renato Santiago": {
-    "status": "Contrário",
-    "parlamentarID": 245
-   },
-   "Claudio Apolinario": {
-    "status": "Contrário",
-    "parlamentarID": 252
-   },
-   "Roberto Chagas": {
-    "status": "Contrário",
-    "parlamentarID": 240
-   },
-   "Fabião Zagueiro": {
-    "status": "Contrário",
-    "parlamentarID": 247
-   },
-   "Roberto do Eleven": {
-    "status": "Presidente",
-    "parlamentarID": 234
-   },
-   "Fernando Petiti": {
-    "status": "Favorável",
-    "parlamentarID": 40
-   },
-   "Rogério da Acasem": {
-    "status": "Contrário",
-    "parlamentarID": 249
-   },
-   "Gilson Campos": {
-    "status": "Contrário",
-    "parlamentarID": 253
-   },
-   "Senna": {
-    "status": "Contrário",
-    "parlamentarID": 254
-   },
-   "Juliana Fraga": {
-    "status": "Favorável",
-    "parlamentarID": 43
-   },
-   "Sérgio Camargo": {
-    "status": "Favorável",
-    "parlamentarID": 52
-   },
-   "Lino Bispo": {
-    "status": "Contrário",
-    "parlamentarID": 45
-   },
-   "Sidney Campos": {
-    "status": "Contrário",
-    "parlamentarID": 251
-   },
-   "Marcão da Academia": {
-    "status": "Contrário",
-    "parlamentarID": 47
-   },
-   "Thomaz Henrique": {
-    "status": "Favorável",
-    "parlamentarID": 239
-   },
-   "Marcelo Garcia": {
-    "status": "Contrário",
-    "parlamentarID": 244
-   },
-   "Zé Luis": {
-    "status": "Contrário",
-    "parlamentarID": 237
-   },
-   "Milton Vieira Filho": {
-    "status": "Contrário",
-    "parlamentarID": 242
-   }
-  },
-  "sessao_id": 2657,
-  "sessao_data": "10/11/2026",
-  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2657/sessao_2657_20261111165442881_6d0ee904.pdf?identificador=30003A005300",
-  "conferencia": "ok"
- },
- {
-  "processo": null,
-  "assunto": "8) Requerimento nº 4220/2026 - Autoria: Ver. Sérgio Camargo Requer à Prefeitura Municipal informações sobre os apontamentos relativos às metas fiscais, à aplicação de recursos próprios no ensino e à utilização dos recursos do Fundeb constantes da notificação de alertas do Tribunal de Contas do Estado de São Paulo referente a setembro de 2026.",
-  "resultado": "Rejeitado",
-  "totais_pdf": {
-   "presentes": 19,
-   "favoraveis": 8,
-   "contrarios": 10,
-   "abstencoes": 0
-  },
-  "secreta": false,
-  "votos": {
-   "Carlos Abranches": {
-    "status": "Favorável",
-    "parlamentarID": 250
-   },
-   "Renato Santiago": {
-    "status": "Contrário",
-    "parlamentarID": 245
-   },
-   "Claudio Apolinario": {
-    "status": "Contrário",
-    "parlamentarID": 252
-   },
-   "Roberto Chagas": {
-    "status": "Favorável",
-    "parlamentarID": 240
-   },
-   "Fabião Zagueiro": {
-    "status": "Contrário",
-    "parlamentarID": 247
-   },
-   "Roberto do Eleven": {
-    "status": "Presidente",
-    "parlamentarID": 234
-   },
-   "Fernando Petiti": {
-    "status": "Favorável",
-    "parlamentarID": 40
-   },
-   "Rogério da Acasem": {
-    "status": "Contrário",
-    "parlamentarID": 249
-   },
-   "Gilson Campos": {
-    "status": "Contrário",
-    "parlamentarID": 253
-   },
-   "Senna": {
-    "status": "Favorável",
-    "parlamentarID": 254
-   },
-   "Juliana Fraga": {
-    "status": "Favorável",
-    "parlamentarID": 43
-   },
-   "Sérgio Camargo": {
-    "status": "Favorável",
-    "parlamentarID": 52
-   },
-   "Lino Bispo": {
-    "status": "Favorável",
-    "parlamentarID": 45
-   },
-   "Sidney Campos": {
-    "status": "Contrário",
-    "parlamentarID": 251
-   },
-   "Marcão da Academia": {
-    "status": "Contrário",
-    "parlamentarID": 47
-   },
-   "Thomaz Henrique": {
-    "status": "Favorável",
-    "parlamentarID": 239
-   },
-   "Marcelo Garcia": {
-    "status": "Contrário",
-    "parlamentarID": 244
-   },
-   "Zé Luis": {
-    "status": "Contrário",
-    "parlamentarID": 237
-   },
-   "Milton Vieira Filho": {
-    "status": "Contrário",
-    "parlamentarID": 242
-   }
-  },
-  "sessao_id": 2657,
-  "sessao_data": "10/11/2026",
-  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2657/sessao_2657_20261111165442881_6d0ee904.pdf?identificador=30003A005300",
-  "conferencia": "ok"
- },
- {
-  "processo": null,
-  "assunto": "9) Requerimento nº 4223/2026 - Autoria: Ver. Sérgio Camargo Requer à Prefeitura Municipal informações sobre a cobertura vacinal contra o sarampo em São José dos Campos, especialmente quanto à aplicação da segunda dose, às estratégias de busca ativa e às medidas de vigilância epidemiológica.",
-  "resultado": "Rejeitado",
-  "totais_pdf": {
-   "presentes": 19,
-   "favoraveis": 8,
-   "contrarios": 10,
-   "abstencoes": 0
-  },
-  "secreta": false,
-  "votos": {
-   "Carlos Abranches": {
-    "status": "Favorável",
-    "parlamentarID": 250
-   },
-   "Renato Santiago": {
-    "status": "Contrário",
-    "parlamentarID": 245
-   },
-   "Claudio Apolinario": {
-    "status": "Contrário",
-    "parlamentarID": 252
-   },
-   "Roberto Chagas": {
-    "status": "Favorável",
-    "parlamentarID": 240
-   },
-   "Fabião Zagueiro": {
-    "status": "Contrário",
-    "parlamentarID": 247
-   },
-   "Roberto do Eleven": {
-    "status": "Presidente",
-    "parlamentarID": 234
-   },
-   "Fernando Petiti": {
-    "status": "Favorável",
-    "parlamentarID": 40
-   },
-   "Rogério da Acasem": {
-    "status": "Contrário",
-    "parlamentarID": 249
-   },
-   "Gilson Campos": {
-    "status": "Contrário",
-    "parlamentarID": 253
-   },
-   "Senna": {
-    "status": "Favorável",
-    "parlamentarID": 254
-   },
-   "Juliana Fraga": {
-    "status": "Favorável",
-    "parlamentarID": 43
-   },
-   "Sérgio Camargo": {
-    "status": "Favorável",
-    "parlamentarID": 52
-   },
-   "Lino Bispo": {
-    "status": "Favorável",
-    "parlamentarID": 45
-   },
-   "Sidney Campos": {
-    "status": "Contrário",
-    "parlamentarID": 251
-   },
-   "Marcão da Academia": {
-    "status": "Contrário",
-    "parlamentarID": 47
-   },
-   "Thomaz Henrique": {
-    "status": "Favorável",
-    "parlamentarID": 239
-   },
-   "Marcelo Garcia": {
-    "status": "Contrário",
-    "parlamentarID": 244
-   },
-   "Zé Luis": {
-    "status": "Contrário",
-    "parlamentarID": 237
-   },
-   "Milton Vieira Filho": {
-    "status": "Contrário",
-    "parlamentarID": 242
-   }
-  },
-  "sessao_id": 2657,
-  "sessao_data": "10/11/2026",
-  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2657/sessao_2657_20261111165442881_6d0ee904.pdf?identificador=30003A005300",
-  "conferencia": "ok"
- },
- {
-  "processo": null,
-  "assunto": "10) Requerimento nº 4246/2026 - Autoria: Vers. Amélia Naomi e Juliana Fraga Requer à Prefeitura Municipal informações sobre a ausência de profissional responsável pelo controle de acesso no CEDIN Maroca Veneziani, localizado no bairro Alto da Ponte.",
-  "resultado": "Rejeitado",
-  "totais_pdf": {
-   "presentes": 19,
-   "favoraveis": 4,
-   "contrarios": 14,
-   "abstencoes": 0
-  },
-  "secreta": false,
-  "votos": {
-   "Carlos Abranches": {
-    "status": "Favorável",
-    "parlamentarID": 250
-   },
-   "Renato Santiago": {
-    "status": "Contrário",
-    "parlamentarID": 245
-   },
-   "Claudio Apolinario": {
-    "status": "Contrário",
-    "parlamentarID": 252
-   },
-   "Roberto Chagas": {
-    "status": "Contrário",
-    "parlamentarID": 240
-   },
-   "Fabião Zagueiro": {
-    "status": "Contrário",
-    "parlamentarID": 247
-   },
-   "Roberto do Eleven": {
-    "status": "Presidente",
-    "parlamentarID": 234
-   },
-   "Fernando Petiti": {
-    "status": "Favorável",
-    "parlamentarID": 40
-   },
-   "Rogério da Acasem": {
-    "status": "Contrário",
-    "parlamentarID": 249
-   },
-   "Gilson Campos": {
-    "status": "Contrário",
-    "parlamentarID": 253
-   },
-   "Senna": {
-    "status": "Contrário",
-    "parlamentarID": 254
-   },
-   "Juliana Fraga": {
-    "status": "Favorável",
-    "parlamentarID": 43
-   },
-   "Sérgio Camargo": {
-    "status": "Favorável",
-    "parlamentarID": 52
-   },
-   "Lino Bispo": {
-    "status": "Contrário",
-    "parlamentarID": 45
-   },
-   "Sidney Campos": {
-    "status": "Contrário",
-    "parlamentarID": 251
-   },
-   "Marcão da Academia": {
-    "status": "Contrário",
-    "parlamentarID": 47
-   },
-   "Thomaz Henrique": {
-    "status": "Contrário",
-    "parlamentarID": 239
-   },
-   "Marcelo Garcia": {
-    "status": "Contrário",
-    "parlamentarID": 244
-   },
-   "Zé Luis": {
-    "status": "Contrário",
-    "parlamentarID": 237
-   },
-   "Milton Vieira Filho": {
-    "status": "Contrário",
-    "parlamentarID": 242
-   }
-  },
-  "sessao_id": 2657,
-  "sessao_data": "10/11/2026",
-  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2657/sessao_2657_20261111165442881_6d0ee904.pdf?identificador=30003A005300",
-  "conferencia": "ok"
- },
- {
-  "processo": null,
-  "assunto": "11) Votação em Bloco dos demais itens constantes da Pauta da 62ª Sessão Ordinária.",
-  "resultado": "Aprovados por unanimidade",
-  "totais_pdf": {
-   "presentes": 19,
-   "favoraveis": 18,
-   "contrarios": 0,
-   "abstencoes": 0
-  },
-  "secreta": false,
-  "votos": {
-   "Carlos Abranches": {
-    "status": "Favorável",
-    "parlamentarID": 250
-   },
-   "Renato Santiago": {
-    "status": "Favorável",
-    "parlamentarID": 245
-   },
-   "Claudio Apolinario": {
-    "status": "Favorável",
-    "parlamentarID": 252
-   },
-   "Roberto Chagas": {
-    "status": "Favorável",
-    "parlamentarID": 240
-   },
-   "Fabião Zagueiro": {
-    "status": "Favorável",
-    "parlamentarID": 247
-   },
-   "Roberto do Eleven": {
-    "status": "Presidente",
-    "parlamentarID": 234
-   },
-   "Fernando Petiti": {
-    "status": "Favorável",
-    "parlamentarID": 40
-   },
-   "Rogério da Acasem": {
-    "status": "Favorável",
-    "parlamentarID": 249
-   },
-   "Gilson Campos": {
-    "status": "Favorável",
-    "parlamentarID": 253
-   },
-   "Senna": {
-    "status": "Favorável",
-    "parlamentarID": 254
-   },
-   "Juliana Fraga": {
-    "status": "Favorável",
-    "parlamentarID": 43
-   },
-   "Sérgio Camargo": {
-    "status": "Favorável",
-    "parlamentarID": 52
-   },
-   "Lino Bispo": {
-    "status": "Favorável",
-    "parlamentarID": 45
-   },
-   "Sidney Campos": {
-    "status": "Favorável",
-    "parlamentarID": 251
-   },
-   "Marcão da Academia": {
-    "status": "Favorável",
-    "parlamentarID": 47
-   },
-   "Thomaz Henrique": {
-    "status": "Favorável",
-    "parlamentarID": 239
-   },
-   "Marcelo Garcia": {
-    "status": "Favorável",
-    "parlamentarID": 244
-   },
-   "Zé Luis": {
-    "status": "Favorável",
-    "parlamentarID": 237
-   },
-   "Milton Vieira Filho": {
-    "status": "Favorável",
-    "parlamentarID": 242
-   }
-  },
-  "sessao_id": 2657,
-  "sessao_data": "10/11/2026",
-  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2657/sessao_2657_20261111165442881_6d0ee904.pdf?identificador=30003A005300",
-  "conferencia": "ok"
- },
- {
   "processo": "11240/2026",
   "assunto": "1) Processo nº 11240/2026 - Proposta de Emenda à Lei Orgânica nº 1/2026 - Autoria: Poder Executivo (2º Turno) Altera o artigo 258 da Lei Orgânica do Município, de 5 de abril de 1990.",
   "resultado": "Aprovada",
@@ -127981,6 +126947,5126 @@
   "sessao_id": 2651,
   "sessao_data": "20/10/2026",
   "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2651/sessao_2651_20261021140440668_a63579f6.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": "15860/2026",
+  "assunto": "1) Processo nº 15860/2026 - Projeto de Lei nº 466/2026 - Autoria: Ver. Senna Denomina a Rua 45, do Residencial Parque da Floresta, de Rua Oristeve Vilas Boas Simões.",
+  "resultado": "Aprovado por unanimidade",
+  "totais_pdf": {
+   "presentes": 19,
+   "favoraveis": 18,
+   "contrarios": 0,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Amélia Naomi": {
+    "status": "Favorável",
+    "parlamentarID": 35
+   },
+   "Rafael Pascucci": {
+    "status": "Favorável",
+    "parlamentarID": 243
+   },
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Renato Santiago": {
+    "status": "Favorável",
+    "parlamentarID": 245
+   },
+   "Claudio Apolinario": {
+    "status": "Favorável",
+    "parlamentarID": 252
+   },
+   "Roberto Chagas": {
+    "status": "Favorável",
+    "parlamentarID": 240
+   },
+   "Fabião Zagueiro": {
+    "status": "Favorável",
+    "parlamentarID": 247
+   },
+   "Roberto do Eleven": {
+    "status": "Presidente",
+    "parlamentarID": 234
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Senna": {
+    "status": "Favorável",
+    "parlamentarID": 254
+   },
+   "Gilson Campos": {
+    "status": "Favorável",
+    "parlamentarID": 253
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Lino Bispo": {
+    "status": "Favorável",
+    "parlamentarID": 45
+   },
+   "Sidney Campos": {
+    "status": "Favorável",
+    "parlamentarID": 251
+   },
+   "Marcão da Academia": {
+    "status": "Favorável",
+    "parlamentarID": 47
+   },
+   "Thomaz Henrique": {
+    "status": "Favorável",
+    "parlamentarID": 239
+   },
+   "Marcelo Garcia": {
+    "status": "Favorável",
+    "parlamentarID": 244
+   },
+   "Zé Luis": {
+    "status": "Favorável",
+    "parlamentarID": 237
+   },
+   "Milton Vieira Filho": {
+    "status": "Favorável",
+    "parlamentarID": 242
+   }
+  },
+  "sessao_id": 2664,
+  "sessao_data": "03/12/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2664/sessao_2664_20261204103549448_131160c0.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": "17084/2026",
+  "assunto": "2) Processo nº 17084/2026 - Projeto de Lei nº 508/2026 - Autoria: Ver. Marcão da Academia Autoriza o Poder Executivo a firmar parceria com o Governo do Estado de São Paulo com o objetivo de implantar no Município de São José dos Campos um “Centro de Atendimento para Endometriose”, e dá outras providências.",
+  "resultado": "Aprovado por unanimidade",
+  "totais_pdf": {
+   "presentes": 19,
+   "favoraveis": 18,
+   "contrarios": 0,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Amélia Naomi": {
+    "status": "Favorável",
+    "parlamentarID": 35
+   },
+   "Rafael Pascucci": {
+    "status": "Favorável",
+    "parlamentarID": 243
+   },
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Renato Santiago": {
+    "status": "Favorável",
+    "parlamentarID": 245
+   },
+   "Claudio Apolinario": {
+    "status": "Favorável",
+    "parlamentarID": 252
+   },
+   "Roberto Chagas": {
+    "status": "Favorável",
+    "parlamentarID": 240
+   },
+   "Fabião Zagueiro": {
+    "status": "Favorável",
+    "parlamentarID": 247
+   },
+   "Roberto do Eleven": {
+    "status": "Presidente",
+    "parlamentarID": 234
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Senna": {
+    "status": "Favorável",
+    "parlamentarID": 254
+   },
+   "Gilson Campos": {
+    "status": "Favorável",
+    "parlamentarID": 253
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Lino Bispo": {
+    "status": "Favorável",
+    "parlamentarID": 45
+   },
+   "Sidney Campos": {
+    "status": "Favorável",
+    "parlamentarID": 251
+   },
+   "Marcão da Academia": {
+    "status": "Favorável",
+    "parlamentarID": 47
+   },
+   "Thomaz Henrique": {
+    "status": "Favorável",
+    "parlamentarID": 239
+   },
+   "Marcelo Garcia": {
+    "status": "Favorável",
+    "parlamentarID": 244
+   },
+   "Zé Luis": {
+    "status": "Favorável",
+    "parlamentarID": 237
+   },
+   "Milton Vieira Filho": {
+    "status": "Favorável",
+    "parlamentarID": 242
+   }
+  },
+  "sessao_id": 2664,
+  "sessao_data": "03/12/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2664/sessao_2664_20261204103549448_131160c0.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": "17299/2026",
+  "assunto": "3) Processo nº 17299/2026 - Projeto de Lei nº 513/2026 - Autoria: Ver. Roberto do Eleven Denomina a Rua 9 do bairro Santa Lucia 1 - C, de Rua Elis Regina dos Santos Lima.",
+  "resultado": "Aprovado por unanimidade",
+  "totais_pdf": {
+   "presentes": 19,
+   "favoraveis": 18,
+   "contrarios": 0,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Amélia Naomi": {
+    "status": "Favorável",
+    "parlamentarID": 35
+   },
+   "Rafael Pascucci": {
+    "status": "Favorável",
+    "parlamentarID": 243
+   },
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Renato Santiago": {
+    "status": "Favorável",
+    "parlamentarID": 245
+   },
+   "Claudio Apolinario": {
+    "status": "Favorável",
+    "parlamentarID": 252
+   },
+   "Roberto Chagas": {
+    "status": "Favorável",
+    "parlamentarID": 240
+   },
+   "Fabião Zagueiro": {
+    "status": "Favorável",
+    "parlamentarID": 247
+   },
+   "Roberto do Eleven": {
+    "status": "Presidente",
+    "parlamentarID": 234
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Senna": {
+    "status": "Favorável",
+    "parlamentarID": 254
+   },
+   "Gilson Campos": {
+    "status": "Favorável",
+    "parlamentarID": 253
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Lino Bispo": {
+    "status": "Favorável",
+    "parlamentarID": 45
+   },
+   "Sidney Campos": {
+    "status": "Favorável",
+    "parlamentarID": 251
+   },
+   "Marcão da Academia": {
+    "status": "Favorável",
+    "parlamentarID": 47
+   },
+   "Thomaz Henrique": {
+    "status": "Favorável",
+    "parlamentarID": 239
+   },
+   "Marcelo Garcia": {
+    "status": "Favorável",
+    "parlamentarID": 244
+   },
+   "Zé Luis": {
+    "status": "Favorável",
+    "parlamentarID": 237
+   },
+   "Milton Vieira Filho": {
+    "status": "Favorável",
+    "parlamentarID": 242
+   }
+  },
+  "sessao_id": 2664,
+  "sessao_data": "03/12/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2664/sessao_2664_20261204103549448_131160c0.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": "18579/2026",
+  "assunto": "4) Processo nº 18579/2026 - Projeto de Lei nº 528/2026 - Autoria: Ver. Renato Santiago Denomina a Rua 12, do Parque Una, de Rua Gislaine da Costa Nascimento Raposo.",
+  "resultado": "Aprovado por unanimidade",
+  "totais_pdf": {
+   "presentes": 19,
+   "favoraveis": 18,
+   "contrarios": 0,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Amélia Naomi": {
+    "status": "Favorável",
+    "parlamentarID": 35
+   },
+   "Rafael Pascucci": {
+    "status": "Favorável",
+    "parlamentarID": 243
+   },
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Renato Santiago": {
+    "status": "Favorável",
+    "parlamentarID": 245
+   },
+   "Claudio Apolinario": {
+    "status": "Favorável",
+    "parlamentarID": 252
+   },
+   "Roberto Chagas": {
+    "status": "Favorável",
+    "parlamentarID": 240
+   },
+   "Fabião Zagueiro": {
+    "status": "Favorável",
+    "parlamentarID": 247
+   },
+   "Roberto do Eleven": {
+    "status": "Presidente",
+    "parlamentarID": 234
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Senna": {
+    "status": "Favorável",
+    "parlamentarID": 254
+   },
+   "Gilson Campos": {
+    "status": "Favorável",
+    "parlamentarID": 253
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Lino Bispo": {
+    "status": "Favorável",
+    "parlamentarID": 45
+   },
+   "Sidney Campos": {
+    "status": "Favorável",
+    "parlamentarID": 251
+   },
+   "Marcão da Academia": {
+    "status": "Favorável",
+    "parlamentarID": 47
+   },
+   "Thomaz Henrique": {
+    "status": "Favorável",
+    "parlamentarID": 239
+   },
+   "Marcelo Garcia": {
+    "status": "Favorável",
+    "parlamentarID": 244
+   },
+   "Zé Luis": {
+    "status": "Favorável",
+    "parlamentarID": 237
+   },
+   "Milton Vieira Filho": {
+    "status": "Favorável",
+    "parlamentarID": 242
+   }
+  },
+  "sessao_id": 2664,
+  "sessao_data": "03/12/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2664/sessao_2664_20261204103549448_131160c0.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": "20666/2026",
+  "assunto": "1) Tramitação da Emenda nº 1, de autoria do Ver. Sérgio Camargo, ao Processo nº 20666/2026 - Projeto de Lei Complementar nº 23/2026 - Autoria: Poder Executivo Acrescenta parágrafo único ao art. 2º do Projeto de Lei Complementar nº 23/2026 para assegurar a continuidade dos direitos funcionais dos integrantes da Guarda Civil Municipal na transformação institucional da corporação.",
+  "resultado": "Rejeitada",
+  "totais_pdf": {
+   "presentes": 20,
+   "favoraveis": 9,
+   "contrarios": 11,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Amélia Naomi": {
+    "status": "Favorável",
+    "parlamentarID": 35
+   },
+   "Milton Vieira Filho": {
+    "status": "Contrário",
+    "parlamentarID": 242
+   },
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Rafael Pascucci": {
+    "status": "Contrário",
+    "parlamentarID": 243
+   },
+   "Claudio Apolinario": {
+    "status": "Contrário",
+    "parlamentarID": 252
+   },
+   "Renato Santiago": {
+    "status": "Contrário",
+    "parlamentarID": 245
+   },
+   "Fabião Zagueiro": {
+    "status": "Contrário",
+    "parlamentarID": 247
+   },
+   "Roberto Chagas": {
+    "status": "Favorável",
+    "parlamentarID": 240
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Roberto do Eleven": {
+    "status": "Contrário",
+    "parlamentarID": 234
+   },
+   "Gilson Campos": {
+    "status": "Contrário",
+    "parlamentarID": 253
+   },
+   "Senna": {
+    "status": "Favorável",
+    "parlamentarID": 254
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Lino Bispo": {
+    "status": "Favorável",
+    "parlamentarID": 45
+   },
+   "Sidney Campos": {
+    "status": "Contrário",
+    "parlamentarID": 251
+   },
+   "Marcão da Academia": {
+    "status": "Contrário",
+    "parlamentarID": 47
+   },
+   "Thomaz Henrique": {
+    "status": "Favorável",
+    "parlamentarID": 239
+   },
+   "Marcelo Garcia": {
+    "status": "Contrário",
+    "parlamentarID": 244
+   },
+   "Zé Luis": {
+    "status": "Contrário",
+    "parlamentarID": 237
+   }
+  },
+  "sessao_id": 2662,
+  "sessao_data": "26/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2662/sessao_2662_20261127105911855_58126de3.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": "20666/2026",
+  "assunto": "2) Tramitação da Emenda nº 2, de autoria do Ver. Sérgio Camargo, ao Processo nº 20666/2026 - Projeto de Lei Complementar nº 23/2026 - Autoria: Poder Executivo Altera o art. 4º do Projeto de Lei Complementar nº 23/2026 para condicionar a produção dos efeitos da transformação da Guarda Civil Municipal em Polícia Municipal ao cumprimento dos requisitos constitucionais e legais aplicáveis.",
+  "resultado": "Rejeitada",
+  "totais_pdf": {
+   "presentes": 20,
+   "favoraveis": 9,
+   "contrarios": 11,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Amélia Naomi": {
+    "status": "Favorável",
+    "parlamentarID": 35
+   },
+   "Milton Vieira Filho": {
+    "status": "Contrário",
+    "parlamentarID": 242
+   },
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Rafael Pascucci": {
+    "status": "Contrário",
+    "parlamentarID": 243
+   },
+   "Claudio Apolinario": {
+    "status": "Contrário",
+    "parlamentarID": 252
+   },
+   "Renato Santiago": {
+    "status": "Contrário",
+    "parlamentarID": 245
+   },
+   "Fabião Zagueiro": {
+    "status": "Contrário",
+    "parlamentarID": 247
+   },
+   "Roberto Chagas": {
+    "status": "Favorável",
+    "parlamentarID": 240
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Roberto do Eleven": {
+    "status": "Contrário",
+    "parlamentarID": 234
+   },
+   "Gilson Campos": {
+    "status": "Contrário",
+    "parlamentarID": 253
+   },
+   "Senna": {
+    "status": "Favorável",
+    "parlamentarID": 254
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Lino Bispo": {
+    "status": "Favorável",
+    "parlamentarID": 45
+   },
+   "Sidney Campos": {
+    "status": "Contrário",
+    "parlamentarID": 251
+   },
+   "Marcão da Academia": {
+    "status": "Contrário",
+    "parlamentarID": 47
+   },
+   "Thomaz Henrique": {
+    "status": "Favorável",
+    "parlamentarID": 239
+   },
+   "Marcelo Garcia": {
+    "status": "Contrário",
+    "parlamentarID": 244
+   },
+   "Zé Luis": {
+    "status": "Contrário",
+    "parlamentarID": 237
+   }
+  },
+  "sessao_id": 2662,
+  "sessao_data": "26/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2662/sessao_2662_20261127105911855_58126de3.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": "20706/2026",
+  "assunto": "3) Tramitação da Emenda nº 1, de autoria do Ver. Sérgio Camargo, ao Processo nº 20706/2026 - Projeto de Lei nº 559/2026 - Autoria: Poder Executivo Acrescenta parágrafo único ao art. 1º do Projeto de Lei nº 559/2026 para adequar as disposições relativas à representação e à substituição dos integrantes do Conselho Curador da FUNDHAS à sua nova composição.",
+  "resultado": "Rejeitada",
+  "totais_pdf": {
+   "presentes": 20,
+   "favoraveis": 9,
+   "contrarios": 11,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Amélia Naomi": {
+    "status": "Favorável",
+    "parlamentarID": 35
+   },
+   "Milton Vieira Filho": {
+    "status": "Contrário",
+    "parlamentarID": 242
+   },
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Rafael Pascucci": {
+    "status": "Contrário",
+    "parlamentarID": 243
+   },
+   "Claudio Apolinario": {
+    "status": "Contrário",
+    "parlamentarID": 252
+   },
+   "Renato Santiago": {
+    "status": "Contrário",
+    "parlamentarID": 245
+   },
+   "Fabião Zagueiro": {
+    "status": "Contrário",
+    "parlamentarID": 247
+   },
+   "Roberto Chagas": {
+    "status": "Favorável",
+    "parlamentarID": 240
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Roberto do Eleven": {
+    "status": "Contrário",
+    "parlamentarID": 234
+   },
+   "Gilson Campos": {
+    "status": "Contrário",
+    "parlamentarID": 253
+   },
+   "Senna": {
+    "status": "Favorável",
+    "parlamentarID": 254
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Lino Bispo": {
+    "status": "Favorável",
+    "parlamentarID": 45
+   },
+   "Sidney Campos": {
+    "status": "Contrário",
+    "parlamentarID": 251
+   },
+   "Marcão da Academia": {
+    "status": "Contrário",
+    "parlamentarID": 47
+   },
+   "Thomaz Henrique": {
+    "status": "Favorável",
+    "parlamentarID": 239
+   },
+   "Marcelo Garcia": {
+    "status": "Contrário",
+    "parlamentarID": 244
+   },
+   "Zé Luis": {
+    "status": "Contrário",
+    "parlamentarID": 237
+   }
+  },
+  "sessao_id": 2662,
+  "sessao_data": "26/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2662/sessao_2662_20261127105911855_58126de3.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": "20706/2026",
+  "assunto": "4) Tramitação da Emenda nº 2, de autoria do Ver. Sérgio Camargo, ao Processo nº 20706/2026 - Projeto de Lei nº 559/2026 - Autoria: Poder Executivo Altera o art. 1º do Projeto de Lei nº 559/2026 para assegurar a participação obrigatória do Conselho Municipal dos Direitos da Criança e do Adolescente na composição do Conselho Curador da FUNDHAS.",
+  "resultado": "Rejeitada",
+  "totais_pdf": {
+   "presentes": 20,
+   "favoraveis": 9,
+   "contrarios": 11,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Amélia Naomi": {
+    "status": "Favorável",
+    "parlamentarID": 35
+   },
+   "Milton Vieira Filho": {
+    "status": "Contrário",
+    "parlamentarID": 242
+   },
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Rafael Pascucci": {
+    "status": "Contrário",
+    "parlamentarID": 243
+   },
+   "Claudio Apolinario": {
+    "status": "Contrário",
+    "parlamentarID": 252
+   },
+   "Renato Santiago": {
+    "status": "Contrário",
+    "parlamentarID": 245
+   },
+   "Fabião Zagueiro": {
+    "status": "Contrário",
+    "parlamentarID": 247
+   },
+   "Roberto Chagas": {
+    "status": "Favorável",
+    "parlamentarID": 240
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Roberto do Eleven": {
+    "status": "Contrário",
+    "parlamentarID": 234
+   },
+   "Gilson Campos": {
+    "status": "Contrário",
+    "parlamentarID": 253
+   },
+   "Senna": {
+    "status": "Favorável",
+    "parlamentarID": 254
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Lino Bispo": {
+    "status": "Favorável",
+    "parlamentarID": 45
+   },
+   "Sidney Campos": {
+    "status": "Contrário",
+    "parlamentarID": 251
+   },
+   "Marcão da Academia": {
+    "status": "Contrário",
+    "parlamentarID": 47
+   },
+   "Thomaz Henrique": {
+    "status": "Favorável",
+    "parlamentarID": 239
+   },
+   "Marcelo Garcia": {
+    "status": "Contrário",
+    "parlamentarID": 244
+   },
+   "Zé Luis": {
+    "status": "Contrário",
+    "parlamentarID": 237
+   }
+  },
+  "sessao_id": 2662,
+  "sessao_data": "26/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2662/sessao_2662_20261127105911855_58126de3.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": "20783/2026",
+  "assunto": "5) Tramitação da Emenda nº 1, de autoria do Ver. Sérgio Camargo, ao Processo nº 20783/2026 - Projeto de Lei nº 560/2026 - Autoria: Poder Executivo Altera a redação do inciso I do § 1º do art. 1º-A da Lei nº 10.364, de 20 de agosto de 2021, acrescido pelo art. 2º do Projeto de Lei nº 560/2026.",
+  "resultado": "Rejeitada",
+  "totais_pdf": {
+   "presentes": 20,
+   "favoraveis": 9,
+   "contrarios": 11,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Amélia Naomi": {
+    "status": "Favorável",
+    "parlamentarID": 35
+   },
+   "Milton Vieira Filho": {
+    "status": "Contrário",
+    "parlamentarID": 242
+   },
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Rafael Pascucci": {
+    "status": "Contrário",
+    "parlamentarID": 243
+   },
+   "Claudio Apolinario": {
+    "status": "Contrário",
+    "parlamentarID": 252
+   },
+   "Renato Santiago": {
+    "status": "Contrário",
+    "parlamentarID": 245
+   },
+   "Fabião Zagueiro": {
+    "status": "Contrário",
+    "parlamentarID": 247
+   },
+   "Roberto Chagas": {
+    "status": "Favorável",
+    "parlamentarID": 240
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Roberto do Eleven": {
+    "status": "Contrário",
+    "parlamentarID": 234
+   },
+   "Gilson Campos": {
+    "status": "Contrário",
+    "parlamentarID": 253
+   },
+   "Senna": {
+    "status": "Favorável",
+    "parlamentarID": 254
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Lino Bispo": {
+    "status": "Favorável",
+    "parlamentarID": 45
+   },
+   "Sidney Campos": {
+    "status": "Contrário",
+    "parlamentarID": 251
+   },
+   "Marcão da Academia": {
+    "status": "Contrário",
+    "parlamentarID": 47
+   },
+   "Thomaz Henrique": {
+    "status": "Favorável",
+    "parlamentarID": 239
+   },
+   "Marcelo Garcia": {
+    "status": "Contrário",
+    "parlamentarID": 244
+   },
+   "Zé Luis": {
+    "status": "Contrário",
+    "parlamentarID": 237
+   }
+  },
+  "sessao_id": 2662,
+  "sessao_data": "26/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2662/sessao_2662_20261127105911855_58126de3.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": "20783/2026",
+  "assunto": "6) Tramitação da Emenda nº 2, de autoria do Ver. Sérgio Camargo, ao Processo nº 20783/2026 - Projeto de Lei nº 560/2026 - Autoria: Poder Executivo Acrescenta o § 5º ao art. 1º-A da Lei nº 10.364/2021, proposto pelo art. 2º do Projeto de Lei nº 560/2026, para aperfeiçoar os mecanismos de transparência e prestação de contas dos recursos destinados ao fomento esportivo.",
+  "resultado": "Rejeitada",
+  "totais_pdf": {
+   "presentes": 20,
+   "favoraveis": 9,
+   "contrarios": 11,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Amélia Naomi": {
+    "status": "Favorável",
+    "parlamentarID": 35
+   },
+   "Milton Vieira Filho": {
+    "status": "Contrário",
+    "parlamentarID": 242
+   },
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Rafael Pascucci": {
+    "status": "Contrário",
+    "parlamentarID": 243
+   },
+   "Claudio Apolinario": {
+    "status": "Contrário",
+    "parlamentarID": 252
+   },
+   "Renato Santiago": {
+    "status": "Contrário",
+    "parlamentarID": 245
+   },
+   "Fabião Zagueiro": {
+    "status": "Contrário",
+    "parlamentarID": 247
+   },
+   "Roberto Chagas": {
+    "status": "Favorável",
+    "parlamentarID": 240
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Roberto do Eleven": {
+    "status": "Contrário",
+    "parlamentarID": 234
+   },
+   "Gilson Campos": {
+    "status": "Contrário",
+    "parlamentarID": 253
+   },
+   "Senna": {
+    "status": "Favorável",
+    "parlamentarID": 254
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Lino Bispo": {
+    "status": "Favorável",
+    "parlamentarID": 45
+   },
+   "Sidney Campos": {
+    "status": "Contrário",
+    "parlamentarID": 251
+   },
+   "Marcão da Academia": {
+    "status": "Contrário",
+    "parlamentarID": 47
+   },
+   "Thomaz Henrique": {
+    "status": "Favorável",
+    "parlamentarID": 239
+   },
+   "Marcelo Garcia": {
+    "status": "Contrário",
+    "parlamentarID": 244
+   },
+   "Zé Luis": {
+    "status": "Contrário",
+    "parlamentarID": 237
+   }
+  },
+  "sessao_id": 2662,
+  "sessao_data": "26/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2662/sessao_2662_20261127105911855_58126de3.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": "20783/2026",
+  "assunto": "7) Tramitação da Emenda nº 3, de autoria do Ver. Sérgio Camargo, ao Processo nº 20783/2026 - Projeto de Lei nº 560/2026 - Autoria: Poder Executivo Acrescenta o § 4º ao art. 1º-A da Lei nº 10.364/2021, proposto pelo art. 2º do Projeto de Lei nº 560/2026, para assegurar a comprovação da regularidade dos encargos trabalhistas, previdenciários e fundiários.",
+  "resultado": "Rejeitada",
+  "totais_pdf": {
+   "presentes": 20,
+   "favoraveis": 9,
+   "contrarios": 11,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Amélia Naomi": {
+    "status": "Favorável",
+    "parlamentarID": 35
+   },
+   "Milton Vieira Filho": {
+    "status": "Contrário",
+    "parlamentarID": 242
+   },
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Rafael Pascucci": {
+    "status": "Contrário",
+    "parlamentarID": 243
+   },
+   "Claudio Apolinario": {
+    "status": "Contrário",
+    "parlamentarID": 252
+   },
+   "Renato Santiago": {
+    "status": "Contrário",
+    "parlamentarID": 245
+   },
+   "Fabião Zagueiro": {
+    "status": "Contrário",
+    "parlamentarID": 247
+   },
+   "Roberto Chagas": {
+    "status": "Favorável",
+    "parlamentarID": 240
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Roberto do Eleven": {
+    "status": "Contrário",
+    "parlamentarID": 234
+   },
+   "Gilson Campos": {
+    "status": "Contrário",
+    "parlamentarID": 253
+   },
+   "Senna": {
+    "status": "Favorável",
+    "parlamentarID": 254
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Lino Bispo": {
+    "status": "Favorável",
+    "parlamentarID": 45
+   },
+   "Sidney Campos": {
+    "status": "Contrário",
+    "parlamentarID": 251
+   },
+   "Marcão da Academia": {
+    "status": "Contrário",
+    "parlamentarID": 47
+   },
+   "Thomaz Henrique": {
+    "status": "Favorável",
+    "parlamentarID": 239
+   },
+   "Marcelo Garcia": {
+    "status": "Contrário",
+    "parlamentarID": 244
+   },
+   "Zé Luis": {
+    "status": "Contrário",
+    "parlamentarID": 237
+   }
+  },
+  "sessao_id": 2662,
+  "sessao_data": "26/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2662/sessao_2662_20261127105911855_58126de3.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": "20882/2026",
+  "assunto": "8) Tramitação da Emenda nº 1, de autoria do Ver. Sérgio Camargo, ao Processo nº 20882/2026 - Projeto de Lei Complementar nº 25/2026 - Autoria: Poder Executivo Altera o art. 5º do Projeto de Lei Complementar nº 25/2026 para adequar a suplementação das dotações destinadas à ampliação do Quadro do Magistério Público Municipal à legislação orçamentária aplicável.",
+  "resultado": "Rejeitada",
+  "totais_pdf": {
+   "presentes": 20,
+   "favoraveis": 9,
+   "contrarios": 11,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Amélia Naomi": {
+    "status": "Favorável",
+    "parlamentarID": 35
+   },
+   "Milton Vieira Filho": {
+    "status": "Contrário",
+    "parlamentarID": 242
+   },
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Rafael Pascucci": {
+    "status": "Contrário",
+    "parlamentarID": 243
+   },
+   "Claudio Apolinario": {
+    "status": "Contrário",
+    "parlamentarID": 252
+   },
+   "Renato Santiago": {
+    "status": "Contrário",
+    "parlamentarID": 245
+   },
+   "Fabião Zagueiro": {
+    "status": "Contrário",
+    "parlamentarID": 247
+   },
+   "Roberto Chagas": {
+    "status": "Favorável",
+    "parlamentarID": 240
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Roberto do Eleven": {
+    "status": "Contrário",
+    "parlamentarID": 234
+   },
+   "Gilson Campos": {
+    "status": "Contrário",
+    "parlamentarID": 253
+   },
+   "Senna": {
+    "status": "Favorável",
+    "parlamentarID": 254
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Lino Bispo": {
+    "status": "Favorável",
+    "parlamentarID": 45
+   },
+   "Sidney Campos": {
+    "status": "Contrário",
+    "parlamentarID": 251
+   },
+   "Marcão da Academia": {
+    "status": "Contrário",
+    "parlamentarID": 47
+   },
+   "Thomaz Henrique": {
+    "status": "Favorável",
+    "parlamentarID": 239
+   },
+   "Marcelo Garcia": {
+    "status": "Contrário",
+    "parlamentarID": 244
+   },
+   "Zé Luis": {
+    "status": "Contrário",
+    "parlamentarID": 237
+   }
+  },
+  "sessao_id": 2662,
+  "sessao_data": "26/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2662/sessao_2662_20261127105911855_58126de3.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": "20882/2026",
+  "assunto": "9) Tramitação da Emenda nº 2, de autoria do Ver. Sérgio Camargo, ao Processo nº 20882/2026 - Projeto de Lei Complementar nº 25/2026 - Autoria: Poder Executivo Acrescenta o art. 5º-A ao Projeto de Lei Complementar nº 25/2026 para estabelecer diretrizes de transparência quanto aos quantitativos de cargos e funções do Quadro do Magistério Público Municipal.",
+  "resultado": "Rejeitada",
+  "totais_pdf": {
+   "presentes": 20,
+   "favoraveis": 9,
+   "contrarios": 11,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Amélia Naomi": {
+    "status": "Favorável",
+    "parlamentarID": 35
+   },
+   "Milton Vieira Filho": {
+    "status": "Contrário",
+    "parlamentarID": 242
+   },
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Rafael Pascucci": {
+    "status": "Contrário",
+    "parlamentarID": 243
+   },
+   "Claudio Apolinario": {
+    "status": "Contrário",
+    "parlamentarID": 252
+   },
+   "Renato Santiago": {
+    "status": "Contrário",
+    "parlamentarID": 245
+   },
+   "Fabião Zagueiro": {
+    "status": "Contrário",
+    "parlamentarID": 247
+   },
+   "Roberto Chagas": {
+    "status": "Favorável",
+    "parlamentarID": 240
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Roberto do Eleven": {
+    "status": "Contrário",
+    "parlamentarID": 234
+   },
+   "Gilson Campos": {
+    "status": "Contrário",
+    "parlamentarID": 253
+   },
+   "Senna": {
+    "status": "Favorável",
+    "parlamentarID": 254
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Lino Bispo": {
+    "status": "Favorável",
+    "parlamentarID": 45
+   },
+   "Sidney Campos": {
+    "status": "Contrário",
+    "parlamentarID": 251
+   },
+   "Marcão da Academia": {
+    "status": "Contrário",
+    "parlamentarID": 47
+   },
+   "Thomaz Henrique": {
+    "status": "Favorável",
+    "parlamentarID": 239
+   },
+   "Marcelo Garcia": {
+    "status": "Contrário",
+    "parlamentarID": 244
+   },
+   "Zé Luis": {
+    "status": "Contrário",
+    "parlamentarID": 237
+   }
+  },
+  "sessao_id": 2662,
+  "sessao_data": "26/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2662/sessao_2662_20261127105911855_58126de3.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": "21133/2026",
+  "assunto": "10) Tramitação da Emenda nº 5, de autoria da Ver.ª Amélia Naomi, ao Processo nº 21133/2026 - Projeto de Lei nº 567/2026 - Autoria: Poder Executivo Altera o art. 2º do projeto para retirar a dispensa de multa no parcelamento.",
+  "resultado": "Rejeitada",
+  "totais_pdf": {
+   "presentes": 20,
+   "favoraveis": 6,
+   "contrarios": 14,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Amélia Naomi": {
+    "status": "Favorável",
+    "parlamentarID": 35
+   },
+   "Milton Vieira Filho": {
+    "status": "Contrário",
+    "parlamentarID": 242
+   },
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Rafael Pascucci": {
+    "status": "Contrário",
+    "parlamentarID": 243
+   },
+   "Claudio Apolinario": {
+    "status": "Contrário",
+    "parlamentarID": 252
+   },
+   "Renato Santiago": {
+    "status": "Contrário",
+    "parlamentarID": 245
+   },
+   "Fabião Zagueiro": {
+    "status": "Contrário",
+    "parlamentarID": 247
+   },
+   "Roberto Chagas": {
+    "status": "Contrário",
+    "parlamentarID": 240
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Roberto do Eleven": {
+    "status": "Contrário",
+    "parlamentarID": 234
+   },
+   "Gilson Campos": {
+    "status": "Contrário",
+    "parlamentarID": 253
+   },
+   "Senna": {
+    "status": "Contrário",
+    "parlamentarID": 254
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Lino Bispo": {
+    "status": "Contrário",
+    "parlamentarID": 45
+   },
+   "Sidney Campos": {
+    "status": "Contrário",
+    "parlamentarID": 251
+   },
+   "Marcão da Academia": {
+    "status": "Contrário",
+    "parlamentarID": 47
+   },
+   "Thomaz Henrique": {
+    "status": "Favorável",
+    "parlamentarID": 239
+   },
+   "Marcelo Garcia": {
+    "status": "Contrário",
+    "parlamentarID": 244
+   },
+   "Zé Luis": {
+    "status": "Contrário",
+    "parlamentarID": 237
+   }
+  },
+  "sessao_id": 2662,
+  "sessao_data": "26/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2662/sessao_2662_20261127105911855_58126de3.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": "20882/2026",
+  "assunto": "11) Processo nº 20882/2026 - Projeto de Lei Complementar nº 25/2026 - Autoria: Poder Executivo Cria cargos de provimento efetivo e funções no Quadro do Magistério Público Municipal, altera a Lei Complementar nº 454, de 8 de dezembro de 2011, que dispõe sobre o Plano de Cargos, Carreira e Vencimento do Magistério Público Municipal - PCCVM, e dá outras providências. Emenda nº 3 - Autoria: Comissão d",
+  "resultado": "Aprovada por unanimidade",
+  "totais_pdf": {
+   "presentes": 20,
+   "favoraveis": 20,
+   "contrarios": 0,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Amélia Naomi": {
+    "status": "Favorável",
+    "parlamentarID": 35
+   },
+   "Milton Vieira Filho": {
+    "status": "Favorável",
+    "parlamentarID": 242
+   },
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Rafael Pascucci": {
+    "status": "Favorável",
+    "parlamentarID": 243
+   },
+   "Claudio Apolinario": {
+    "status": "Favorável",
+    "parlamentarID": 252
+   },
+   "Renato Santiago": {
+    "status": "Favorável",
+    "parlamentarID": 245
+   },
+   "Fabião Zagueiro": {
+    "status": "Favorável",
+    "parlamentarID": 247
+   },
+   "Roberto Chagas": {
+    "status": "Favorável",
+    "parlamentarID": 240
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Roberto do Eleven": {
+    "status": "Favorável",
+    "parlamentarID": 234
+   },
+   "Gilson Campos": {
+    "status": "Favorável",
+    "parlamentarID": 253
+   },
+   "Senna": {
+    "status": "Favorável",
+    "parlamentarID": 254
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Lino Bispo": {
+    "status": "Favorável",
+    "parlamentarID": 45
+   },
+   "Sidney Campos": {
+    "status": "Favorável",
+    "parlamentarID": 251
+   },
+   "Marcão da Academia": {
+    "status": "Favorável",
+    "parlamentarID": 47
+   },
+   "Thomaz Henrique": {
+    "status": "Favorável",
+    "parlamentarID": 239
+   },
+   "Marcelo Garcia": {
+    "status": "Favorável",
+    "parlamentarID": 244
+   },
+   "Zé Luis": {
+    "status": "Favorável",
+    "parlamentarID": 237
+   }
+  },
+  "sessao_id": 2662,
+  "sessao_data": "26/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2662/sessao_2662_20261127105911855_58126de3.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": "20882/2026",
+  "assunto": "11) Processo nº 20882/2026 - Projeto de Lei Complementar nº 25/2026 - Autoria: Poder Executivo Cria cargos de provimento efetivo e funções no Quadro do Magistério Público Municipal, altera a Lei Complementar nº 454, de 8 de dezembro de 2011, que dispõe sobre o Plano de Cargos, Carreira e Vencimento do Magistério Público Municipal - PCCVM, e dá outras providências. Projeto de Lei Complementar nº 25",
+  "resultado": "Aprovado por unanimidade",
+  "totais_pdf": {
+   "presentes": 20,
+   "favoraveis": 20,
+   "contrarios": 0,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Amélia Naomi": {
+    "status": "Favorável",
+    "parlamentarID": 35
+   },
+   "Milton Vieira Filho": {
+    "status": "Favorável",
+    "parlamentarID": 242
+   },
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Rafael Pascucci": {
+    "status": "Favorável",
+    "parlamentarID": 243
+   },
+   "Claudio Apolinario": {
+    "status": "Favorável",
+    "parlamentarID": 252
+   },
+   "Renato Santiago": {
+    "status": "Favorável",
+    "parlamentarID": 245
+   },
+   "Fabião Zagueiro": {
+    "status": "Favorável",
+    "parlamentarID": 247
+   },
+   "Roberto Chagas": {
+    "status": "Favorável",
+    "parlamentarID": 240
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Roberto do Eleven": {
+    "status": "Favorável",
+    "parlamentarID": 234
+   },
+   "Gilson Campos": {
+    "status": "Favorável",
+    "parlamentarID": 253
+   },
+   "Senna": {
+    "status": "Favorável",
+    "parlamentarID": 254
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Lino Bispo": {
+    "status": "Favorável",
+    "parlamentarID": 45
+   },
+   "Sidney Campos": {
+    "status": "Favorável",
+    "parlamentarID": 251
+   },
+   "Marcão da Academia": {
+    "status": "Favorável",
+    "parlamentarID": 47
+   },
+   "Thomaz Henrique": {
+    "status": "Favorável",
+    "parlamentarID": 239
+   },
+   "Marcelo Garcia": {
+    "status": "Favorável",
+    "parlamentarID": 244
+   },
+   "Zé Luis": {
+    "status": "Favorável",
+    "parlamentarID": 237
+   }
+  },
+  "sessao_id": 2662,
+  "sessao_data": "26/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2662/sessao_2662_20261127105911855_58126de3.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": "17155/2026",
+  "assunto": "12) Processo nº 17155/2026 - Projeto de Lei nº 509/2026 - Autoria: Ver. Roberto do Eleven Denomina a Rua 2, do bairro Mato Dentro A, de Rua Lauro Marcondes Caraça.",
+  "resultado": "Aprovado por unanimidade",
+  "totais_pdf": {
+   "presentes": 20,
+   "favoraveis": 19,
+   "contrarios": 0,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Amélia Naomi": {
+    "status": "Favorável",
+    "parlamentarID": 35
+   },
+   "Milton Vieira Filho": {
+    "status": "Favorável",
+    "parlamentarID": 242
+   },
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Rafael Pascucci": {
+    "status": "Favorável",
+    "parlamentarID": 243
+   },
+   "Claudio Apolinario": {
+    "status": "Favorável",
+    "parlamentarID": 252
+   },
+   "Renato Santiago": {
+    "status": "Favorável",
+    "parlamentarID": 245
+   },
+   "Fabião Zagueiro": {
+    "status": "Favorável",
+    "parlamentarID": 247
+   },
+   "Roberto Chagas": {
+    "status": "Favorável",
+    "parlamentarID": 240
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Roberto do Eleven": {
+    "status": "Presidente",
+    "parlamentarID": 234
+   },
+   "Gilson Campos": {
+    "status": "Favorável",
+    "parlamentarID": 253
+   },
+   "Senna": {
+    "status": "Favorável",
+    "parlamentarID": 254
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Lino Bispo": {
+    "status": "Favorável",
+    "parlamentarID": 45
+   },
+   "Sidney Campos": {
+    "status": "Favorável",
+    "parlamentarID": 251
+   },
+   "Marcão da Academia": {
+    "status": "Favorável",
+    "parlamentarID": 47
+   },
+   "Thomaz Henrique": {
+    "status": "Favorável",
+    "parlamentarID": 239
+   },
+   "Marcelo Garcia": {
+    "status": "Favorável",
+    "parlamentarID": 244
+   },
+   "Zé Luis": {
+    "status": "Favorável",
+    "parlamentarID": 237
+   }
+  },
+  "sessao_id": 2662,
+  "sessao_data": "26/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2662/sessao_2662_20261127105911855_58126de3.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": "18611/2026",
+  "assunto": "13) Processo nº 18611/2026 - Projeto de Lei nº 530/2026 - Autoria: Ver. Renato Santiago Estabelece diretrizes para a avaliação preventiva das condições de segurança dos campos de futebol e demais equipamentos esportivos públicos no Município de São José dos Campos e dá outras providências.",
+  "resultado": "Aprovado por unanimidade",
+  "totais_pdf": {
+   "presentes": 20,
+   "favoraveis": 19,
+   "contrarios": 0,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Amélia Naomi": {
+    "status": "Favorável",
+    "parlamentarID": 35
+   },
+   "Milton Vieira Filho": {
+    "status": "Favorável",
+    "parlamentarID": 242
+   },
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Rafael Pascucci": {
+    "status": "Favorável",
+    "parlamentarID": 243
+   },
+   "Claudio Apolinario": {
+    "status": "Favorável",
+    "parlamentarID": 252
+   },
+   "Renato Santiago": {
+    "status": "Favorável",
+    "parlamentarID": 245
+   },
+   "Fabião Zagueiro": {
+    "status": "Favorável",
+    "parlamentarID": 247
+   },
+   "Roberto Chagas": {
+    "status": "Favorável",
+    "parlamentarID": 240
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Roberto do Eleven": {
+    "status": "Presidente",
+    "parlamentarID": 234
+   },
+   "Gilson Campos": {
+    "status": "Favorável",
+    "parlamentarID": 253
+   },
+   "Senna": {
+    "status": "Favorável",
+    "parlamentarID": 254
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Lino Bispo": {
+    "status": "Favorável",
+    "parlamentarID": 45
+   },
+   "Sidney Campos": {
+    "status": "Favorável",
+    "parlamentarID": 251
+   },
+   "Marcão da Academia": {
+    "status": "Favorável",
+    "parlamentarID": 47
+   },
+   "Thomaz Henrique": {
+    "status": "Favorável",
+    "parlamentarID": 239
+   },
+   "Marcelo Garcia": {
+    "status": "Favorável",
+    "parlamentarID": 244
+   },
+   "Zé Luis": {
+    "status": "Favorável",
+    "parlamentarID": 237
+   }
+  },
+  "sessao_id": 2662,
+  "sessao_data": "26/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2662/sessao_2662_20261127105911855_58126de3.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": "21754/2026",
+  "assunto": "14) Processo nº 21754/2026 - Requerimento nº 4430/2026 - Autoria: Todos os Parlamentares Requer a convocação da Presidência e da Diretoria Executiva da Companhia de Saneamento prestar esclarecimentos sobre as constantes interrupções no abastecimento de água, os recentes registros de alterações nos padrões de qualidade da água distribuída à população e o descumprimento das metas de redução das perd",
+  "resultado": "Aprovado por unanimidade",
+  "totais_pdf": {
+   "presentes": 20,
+   "favoraveis": 19,
+   "contrarios": 0,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Amélia Naomi": {
+    "status": "Favorável",
+    "parlamentarID": 35
+   },
+   "Milton Vieira Filho": {
+    "status": "Favorável",
+    "parlamentarID": 242
+   },
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Rafael Pascucci": {
+    "status": "Favorável",
+    "parlamentarID": 243
+   },
+   "Claudio Apolinario": {
+    "status": "Favorável",
+    "parlamentarID": 252
+   },
+   "Renato Santiago": {
+    "status": "Favorável",
+    "parlamentarID": 245
+   },
+   "Fabião Zagueiro": {
+    "status": "Favorável",
+    "parlamentarID": 247
+   },
+   "Roberto Chagas": {
+    "status": "Favorável",
+    "parlamentarID": 240
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Roberto do Eleven": {
+    "status": "Presidente",
+    "parlamentarID": 234
+   },
+   "Gilson Campos": {
+    "status": "Favorável",
+    "parlamentarID": 253
+   },
+   "Senna": {
+    "status": "Favorável",
+    "parlamentarID": 254
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Lino Bispo": {
+    "status": "Favorável",
+    "parlamentarID": 45
+   },
+   "Sidney Campos": {
+    "status": "Favorável",
+    "parlamentarID": 251
+   },
+   "Marcão da Academia": {
+    "status": "Favorável",
+    "parlamentarID": 47
+   },
+   "Thomaz Henrique": {
+    "status": "Favorável",
+    "parlamentarID": 239
+   },
+   "Marcelo Garcia": {
+    "status": "Favorável",
+    "parlamentarID": 244
+   },
+   "Zé Luis": {
+    "status": "Favorável",
+    "parlamentarID": 237
+   }
+  },
+  "sessao_id": 2662,
+  "sessao_data": "26/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2662/sessao_2662_20261127105911855_58126de3.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": null,
+  "assunto": "1) Votação das atas constantes da Pauta da 66ª Sessão Ordinária Ata Legal e Anais da 63ª Sessão Ordinária realizada em 12 de novembro de 2026 Ata Legal e Anais da 64ª Sessão Ordinária realizada em 17 de novembro de 2026",
+  "resultado": "Aprovadas por unanimidade",
+  "totais_pdf": {
+   "presentes": 20,
+   "favoraveis": 19,
+   "contrarios": 0,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Amélia Naomi": {
+    "status": "Favorável",
+    "parlamentarID": 35
+   },
+   "Milton Vieira Filho": {
+    "status": "Favorável",
+    "parlamentarID": 242
+   },
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Rafael Pascucci": {
+    "status": "Favorável",
+    "parlamentarID": 243
+   },
+   "Claudio Apolinario": {
+    "status": "Favorável",
+    "parlamentarID": 252
+   },
+   "Roberto Chagas": {
+    "status": "Favorável",
+    "parlamentarID": 240
+   },
+   "Fabião Zagueiro": {
+    "status": "Favorável",
+    "parlamentarID": 247
+   },
+   "Roberto do Eleven": {
+    "status": "Presidente",
+    "parlamentarID": 234
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Rogério da Acasem": {
+    "status": "Favorável",
+    "parlamentarID": 249
+   },
+   "Gilson Campos": {
+    "status": "Favorável",
+    "parlamentarID": 253
+   },
+   "Senna": {
+    "status": "Favorável",
+    "parlamentarID": 254
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Lino Bispo": {
+    "status": "Favorável",
+    "parlamentarID": 45
+   },
+   "Sidney Campos": {
+    "status": "Favorável",
+    "parlamentarID": 251
+   },
+   "Marcão da Academia": {
+    "status": "Favorável",
+    "parlamentarID": 47
+   },
+   "Thomaz Henrique": {
+    "status": "Favorável",
+    "parlamentarID": 239
+   },
+   "Marcelo Garcia": {
+    "status": "Favorável",
+    "parlamentarID": 244
+   },
+   "Zé Luis": {
+    "status": "Favorável",
+    "parlamentarID": 237
+   }
+  },
+  "sessao_id": 2661,
+  "sessao_data": "24/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2661/sessao_2661_20261125102511649_f6f1fb5c.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": null,
+  "assunto": "2) Requerimento nº 4323/2026 - Autoria: Ver.ª Amélia Naomi Requer à Prefeitura Municipal informações acerca de possíveis descontos na remuneração dos médicos que prestam serviços nas Unidades de Pronto Atendimento (UPAs) do Município.",
+  "resultado": "Rejeitado",
+  "totais_pdf": {
+   "presentes": 20,
+   "favoraveis": 7,
+   "contrarios": 12,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Amélia Naomi": {
+    "status": "Favorável",
+    "parlamentarID": 35
+   },
+   "Milton Vieira Filho": {
+    "status": "Contrário",
+    "parlamentarID": 242
+   },
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Rafael Pascucci": {
+    "status": "Contrário",
+    "parlamentarID": 243
+   },
+   "Claudio Apolinario": {
+    "status": "Contrário",
+    "parlamentarID": 252
+   },
+   "Roberto Chagas": {
+    "status": "Favorável",
+    "parlamentarID": 240
+   },
+   "Fabião Zagueiro": {
+    "status": "Contrário",
+    "parlamentarID": 247
+   },
+   "Roberto do Eleven": {
+    "status": "Presidente",
+    "parlamentarID": 234
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Rogério da Acasem": {
+    "status": "Contrário",
+    "parlamentarID": 249
+   },
+   "Gilson Campos": {
+    "status": "Contrário",
+    "parlamentarID": 253
+   },
+   "Senna": {
+    "status": "Favorável",
+    "parlamentarID": 254
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Lino Bispo": {
+    "status": "Contrário",
+    "parlamentarID": 45
+   },
+   "Sidney Campos": {
+    "status": "Contrário",
+    "parlamentarID": 251
+   },
+   "Marcão da Academia": {
+    "status": "Contrário",
+    "parlamentarID": 47
+   },
+   "Thomaz Henrique": {
+    "status": "Contrário",
+    "parlamentarID": 239
+   },
+   "Marcelo Garcia": {
+    "status": "Contrário",
+    "parlamentarID": 244
+   },
+   "Zé Luis": {
+    "status": "Contrário",
+    "parlamentarID": 237
+   }
+  },
+  "sessao_id": 2661,
+  "sessao_data": "24/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2661/sessao_2661_20261125102511649_f6f1fb5c.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": null,
+  "assunto": "3) Requerimento nº 4340/2026 - Autoria: Ver.ª Juliana Fraga Requer à Prefeitura Municipal informações sobre a situação da paciente C.R.A., CRA nº 659384, e a demora na realização de cirurgia ginecológica.",
+  "resultado": "Rejeitado",
+  "totais_pdf": {
+   "presentes": 20,
+   "favoraveis": 7,
+   "contrarios": 12,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Amélia Naomi": {
+    "status": "Favorável",
+    "parlamentarID": 35
+   },
+   "Milton Vieira Filho": {
+    "status": "Contrário",
+    "parlamentarID": 242
+   },
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Rafael Pascucci": {
+    "status": "Contrário",
+    "parlamentarID": 243
+   },
+   "Claudio Apolinario": {
+    "status": "Contrário",
+    "parlamentarID": 252
+   },
+   "Roberto Chagas": {
+    "status": "Favorável",
+    "parlamentarID": 240
+   },
+   "Fabião Zagueiro": {
+    "status": "Contrário",
+    "parlamentarID": 247
+   },
+   "Roberto do Eleven": {
+    "status": "Presidente",
+    "parlamentarID": 234
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Rogério da Acasem": {
+    "status": "Favorável",
+    "parlamentarID": 249
+   },
+   "Gilson Campos": {
+    "status": "Contrário",
+    "parlamentarID": 253
+   },
+   "Senna": {
+    "status": "Contrário",
+    "parlamentarID": 254
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Lino Bispo": {
+    "status": "Contrário",
+    "parlamentarID": 45
+   },
+   "Sidney Campos": {
+    "status": "Contrário",
+    "parlamentarID": 251
+   },
+   "Marcão da Academia": {
+    "status": "Contrário",
+    "parlamentarID": 47
+   },
+   "Thomaz Henrique": {
+    "status": "Contrário",
+    "parlamentarID": 239
+   },
+   "Marcelo Garcia": {
+    "status": "Contrário",
+    "parlamentarID": 244
+   },
+   "Zé Luis": {
+    "status": "Contrário",
+    "parlamentarID": 237
+   }
+  },
+  "sessao_id": 2661,
+  "sessao_data": "24/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2661/sessao_2661_20261125102511649_f6f1fb5c.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": null,
+  "assunto": "4) Requerimento nº 4348/2026 - Autoria: Ver.ª Juliana Fraga Requer à Prefeitura Municipal informações sobre o Marco de Gestão Escolar — MdGE da Rede de Ensino Municipal e sua implementação, os instrumentos de acompanhamento e as condições de apoio aos diretores de escola.",
+  "resultado": "Rejeitado",
+  "totais_pdf": {
+   "presentes": 20,
+   "favoraveis": 5,
+   "contrarios": 14,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Amélia Naomi": {
+    "status": "Favorável",
+    "parlamentarID": 35
+   },
+   "Milton Vieira Filho": {
+    "status": "Contrário",
+    "parlamentarID": 242
+   },
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Rafael Pascucci": {
+    "status": "Contrário",
+    "parlamentarID": 243
+   },
+   "Claudio Apolinario": {
+    "status": "Contrário",
+    "parlamentarID": 252
+   },
+   "Roberto Chagas": {
+    "status": "Contrário",
+    "parlamentarID": 240
+   },
+   "Fabião Zagueiro": {
+    "status": "Contrário",
+    "parlamentarID": 247
+   },
+   "Roberto do Eleven": {
+    "status": "Presidente",
+    "parlamentarID": 234
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Rogério da Acasem": {
+    "status": "Contrário",
+    "parlamentarID": 249
+   },
+   "Gilson Campos": {
+    "status": "Contrário",
+    "parlamentarID": 253
+   },
+   "Senna": {
+    "status": "Contrário",
+    "parlamentarID": 254
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Lino Bispo": {
+    "status": "Contrário",
+    "parlamentarID": 45
+   },
+   "Sidney Campos": {
+    "status": "Contrário",
+    "parlamentarID": 251
+   },
+   "Marcão da Academia": {
+    "status": "Contrário",
+    "parlamentarID": 47
+   },
+   "Thomaz Henrique": {
+    "status": "Contrário",
+    "parlamentarID": 239
+   },
+   "Marcelo Garcia": {
+    "status": "Contrário",
+    "parlamentarID": 244
+   },
+   "Zé Luis": {
+    "status": "Contrário",
+    "parlamentarID": 237
+   }
+  },
+  "sessao_id": 2661,
+  "sessao_data": "24/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2661/sessao_2661_20261125102511649_f6f1fb5c.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": null,
+  "assunto": "5) Requerimento nº 4361/2026 - Autoria: Ver.ª Juliana Fraga Requer à Prefeitura Municipal informações sobre o agendamento de consulta com mastologista para A.T.T.T., CRA: 283902.",
+  "resultado": "Rejeitado",
+  "totais_pdf": {
+   "presentes": 20,
+   "favoraveis": 5,
+   "contrarios": 14,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Amélia Naomi": {
+    "status": "Favorável",
+    "parlamentarID": 35
+   },
+   "Milton Vieira Filho": {
+    "status": "Contrário",
+    "parlamentarID": 242
+   },
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Rafael Pascucci": {
+    "status": "Contrário",
+    "parlamentarID": 243
+   },
+   "Claudio Apolinario": {
+    "status": "Contrário",
+    "parlamentarID": 252
+   },
+   "Roberto Chagas": {
+    "status": "Contrário",
+    "parlamentarID": 240
+   },
+   "Fabião Zagueiro": {
+    "status": "Contrário",
+    "parlamentarID": 247
+   },
+   "Roberto do Eleven": {
+    "status": "Presidente",
+    "parlamentarID": 234
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Rogério da Acasem": {
+    "status": "Contrário",
+    "parlamentarID": 249
+   },
+   "Gilson Campos": {
+    "status": "Contrário",
+    "parlamentarID": 253
+   },
+   "Senna": {
+    "status": "Contrário",
+    "parlamentarID": 254
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Lino Bispo": {
+    "status": "Contrário",
+    "parlamentarID": 45
+   },
+   "Sidney Campos": {
+    "status": "Contrário",
+    "parlamentarID": 251
+   },
+   "Marcão da Academia": {
+    "status": "Contrário",
+    "parlamentarID": 47
+   },
+   "Thomaz Henrique": {
+    "status": "Contrário",
+    "parlamentarID": 239
+   },
+   "Marcelo Garcia": {
+    "status": "Contrário",
+    "parlamentarID": 244
+   },
+   "Zé Luis": {
+    "status": "Contrário",
+    "parlamentarID": 237
+   }
+  },
+  "sessao_id": 2661,
+  "sessao_data": "24/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2661/sessao_2661_20261125102511649_f6f1fb5c.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": null,
+  "assunto": "6) Requerimento nº 4367/2026 - Autoria: Ver. Carlos Abranches Requer informações à Prefeitura Municipal sobre as condições de funcionamento das autoclaves e os procedimentos de esterilização de materiais do Hospital Municipal Dr. José de Carvalho Florence.",
+  "resultado": "Rejeitado",
+  "totais_pdf": {
+   "presentes": 20,
+   "favoraveis": 6,
+   "contrarios": 13,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Amélia Naomi": {
+    "status": "Favorável",
+    "parlamentarID": 35
+   },
+   "Milton Vieira Filho": {
+    "status": "Contrário",
+    "parlamentarID": 242
+   },
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Rafael Pascucci": {
+    "status": "Contrário",
+    "parlamentarID": 243
+   },
+   "Claudio Apolinario": {
+    "status": "Contrário",
+    "parlamentarID": 252
+   },
+   "Roberto Chagas": {
+    "status": "Contrário",
+    "parlamentarID": 240
+   },
+   "Fabião Zagueiro": {
+    "status": "Contrário",
+    "parlamentarID": 247
+   },
+   "Roberto do Eleven": {
+    "status": "Presidente",
+    "parlamentarID": 234
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Rogério da Acasem": {
+    "status": "Contrário",
+    "parlamentarID": 249
+   },
+   "Gilson Campos": {
+    "status": "Contrário",
+    "parlamentarID": 253
+   },
+   "Senna": {
+    "status": "Contrário",
+    "parlamentarID": 254
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Lino Bispo": {
+    "status": "Contrário",
+    "parlamentarID": 45
+   },
+   "Sidney Campos": {
+    "status": "Contrário",
+    "parlamentarID": 251
+   },
+   "Marcão da Academia": {
+    "status": "Contrário",
+    "parlamentarID": 47
+   },
+   "Thomaz Henrique": {
+    "status": "Favorável",
+    "parlamentarID": 239
+   },
+   "Marcelo Garcia": {
+    "status": "Contrário",
+    "parlamentarID": 244
+   },
+   "Zé Luis": {
+    "status": "Contrário",
+    "parlamentarID": 237
+   }
+  },
+  "sessao_id": 2661,
+  "sessao_data": "24/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2661/sessao_2661_20261125102511649_f6f1fb5c.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": null,
+  "assunto": "7) Requerimento nº 4369/2026 - Autoria: Ver. Carlos Abranches Requer à Prefeitura Municipal informações acerca da aplicação da Estratégia CE 16 – Prevenção à Colisão de Aves com Edificações, instituída no âmbito do Decreto Municipal nº 19.888/2025 e posteriormente atualizada pelo Decreto nº 20.105/2025.",
+  "resultado": "Rejeitado",
+  "totais_pdf": {
+   "presentes": 20,
+   "favoraveis": 5,
+   "contrarios": 14,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Amélia Naomi": {
+    "status": "Favorável",
+    "parlamentarID": 35
+   },
+   "Milton Vieira Filho": {
+    "status": "Contrário",
+    "parlamentarID": 242
+   },
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Rafael Pascucci": {
+    "status": "Contrário",
+    "parlamentarID": 243
+   },
+   "Claudio Apolinario": {
+    "status": "Contrário",
+    "parlamentarID": 252
+   },
+   "Roberto Chagas": {
+    "status": "Contrário",
+    "parlamentarID": 240
+   },
+   "Fabião Zagueiro": {
+    "status": "Contrário",
+    "parlamentarID": 247
+   },
+   "Roberto do Eleven": {
+    "status": "Presidente",
+    "parlamentarID": 234
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Rogério da Acasem": {
+    "status": "Contrário",
+    "parlamentarID": 249
+   },
+   "Gilson Campos": {
+    "status": "Contrário",
+    "parlamentarID": 253
+   },
+   "Senna": {
+    "status": "Contrário",
+    "parlamentarID": 254
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Lino Bispo": {
+    "status": "Contrário",
+    "parlamentarID": 45
+   },
+   "Sidney Campos": {
+    "status": "Contrário",
+    "parlamentarID": 251
+   },
+   "Marcão da Academia": {
+    "status": "Contrário",
+    "parlamentarID": 47
+   },
+   "Thomaz Henrique": {
+    "status": "Contrário",
+    "parlamentarID": 239
+   },
+   "Marcelo Garcia": {
+    "status": "Contrário",
+    "parlamentarID": 244
+   },
+   "Zé Luis": {
+    "status": "Contrário",
+    "parlamentarID": 237
+   }
+  },
+  "sessao_id": 2661,
+  "sessao_data": "24/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2661/sessao_2661_20261125102511649_f6f1fb5c.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": null,
+  "assunto": "8) Votação em Bloco dos demais itens constantes da Pauta da 66ª Sessão Ordinária.",
+  "resultado": "Aprovados por unanimidade",
+  "totais_pdf": {
+   "presentes": 20,
+   "favoraveis": 19,
+   "contrarios": 0,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Amélia Naomi": {
+    "status": "Favorável",
+    "parlamentarID": 35
+   },
+   "Milton Vieira Filho": {
+    "status": "Favorável",
+    "parlamentarID": 242
+   },
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Rafael Pascucci": {
+    "status": "Favorável",
+    "parlamentarID": 243
+   },
+   "Claudio Apolinario": {
+    "status": "Favorável",
+    "parlamentarID": 252
+   },
+   "Roberto Chagas": {
+    "status": "Favorável",
+    "parlamentarID": 240
+   },
+   "Fabião Zagueiro": {
+    "status": "Favorável",
+    "parlamentarID": 247
+   },
+   "Roberto do Eleven": {
+    "status": "Presidente",
+    "parlamentarID": 234
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Rogério da Acasem": {
+    "status": "Favorável",
+    "parlamentarID": 249
+   },
+   "Gilson Campos": {
+    "status": "Favorável",
+    "parlamentarID": 253
+   },
+   "Senna": {
+    "status": "Favorável",
+    "parlamentarID": 254
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Lino Bispo": {
+    "status": "Favorável",
+    "parlamentarID": 45
+   },
+   "Sidney Campos": {
+    "status": "Favorável",
+    "parlamentarID": 251
+   },
+   "Marcão da Academia": {
+    "status": "Favorável",
+    "parlamentarID": 47
+   },
+   "Thomaz Henrique": {
+    "status": "Favorável",
+    "parlamentarID": 239
+   },
+   "Marcelo Garcia": {
+    "status": "Favorável",
+    "parlamentarID": 244
+   },
+   "Zé Luis": {
+    "status": "Favorável",
+    "parlamentarID": 237
+   }
+  },
+  "sessao_id": 2661,
+  "sessao_data": "24/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2661/sessao_2661_20261125102511649_f6f1fb5c.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": "5819/2021",
+  "assunto": "1) Processo nº 5819/2021 - Projeto de Lei nº 272/2021 - Autoria: Ver. Marcão da Academia Autoriza o Poder Executivo firmar parceria com instituições municipais para instituir o Programa de Oficina de Manutenção e Reparos em cadeiras de rodas manuais e/ou motorizadas, órteses, próteses e meios auxiliares de locomoção, como muletas, bengalas e andadores às pessoas com deficiência, e dá outras provid",
+  "resultado": "Aprovado por unanimidade",
+  "totais_pdf": {
+   "presentes": 20,
+   "favoraveis": 19,
+   "contrarios": 0,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Amélia Naomi": {
+    "status": "Favorável",
+    "parlamentarID": 35
+   },
+   "Milton Vieira Filho": {
+    "status": "Favorável",
+    "parlamentarID": 242
+   },
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Rafael Pascucci": {
+    "status": "Favorável",
+    "parlamentarID": 243
+   },
+   "Claudio Apolinario": {
+    "status": "Favorável",
+    "parlamentarID": 252
+   },
+   "Roberto Chagas": {
+    "status": "Favorável",
+    "parlamentarID": 240
+   },
+   "Fabião Zagueiro": {
+    "status": "Favorável",
+    "parlamentarID": 247
+   },
+   "Roberto do Eleven": {
+    "status": "Presidente",
+    "parlamentarID": 234
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Rogério da Acasem": {
+    "status": "Favorável",
+    "parlamentarID": 249
+   },
+   "Gilson Campos": {
+    "status": "Favorável",
+    "parlamentarID": 253
+   },
+   "Senna": {
+    "status": "Favorável",
+    "parlamentarID": 254
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Lino Bispo": {
+    "status": "Favorável",
+    "parlamentarID": 45
+   },
+   "Sidney Campos": {
+    "status": "Favorável",
+    "parlamentarID": 251
+   },
+   "Marcão da Academia": {
+    "status": "Favorável",
+    "parlamentarID": 47
+   },
+   "Thomaz Henrique": {
+    "status": "Favorável",
+    "parlamentarID": 239
+   },
+   "Marcelo Garcia": {
+    "status": "Favorável",
+    "parlamentarID": 244
+   },
+   "Zé Luis": {
+    "status": "Favorável",
+    "parlamentarID": 237
+   }
+  },
+  "sessao_id": 2659,
+  "sessao_data": "17/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2659/sessao_2659_20261118140841525_cb3326b3.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": "13486/2026",
+  "assunto": "2) Processo nº 13486/2026 - Projeto de Lei nº 431/2026 - Autoria: Ver. Sidney Campos Denomina a viela localizada na Avenida Pico das Agulhas Negras, entre os números 845 e 849, bairro Altos de Santana, de “Viela José Roberto dos Santos”.",
+  "resultado": "Aprovado por unanimidade",
+  "totais_pdf": {
+   "presentes": 20,
+   "favoraveis": 19,
+   "contrarios": 0,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Amélia Naomi": {
+    "status": "Favorável",
+    "parlamentarID": 35
+   },
+   "Milton Vieira Filho": {
+    "status": "Favorável",
+    "parlamentarID": 242
+   },
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Rafael Pascucci": {
+    "status": "Favorável",
+    "parlamentarID": 243
+   },
+   "Claudio Apolinario": {
+    "status": "Favorável",
+    "parlamentarID": 252
+   },
+   "Roberto Chagas": {
+    "status": "Favorável",
+    "parlamentarID": 240
+   },
+   "Fabião Zagueiro": {
+    "status": "Favorável",
+    "parlamentarID": 247
+   },
+   "Roberto do Eleven": {
+    "status": "Presidente",
+    "parlamentarID": 234
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Rogério da Acasem": {
+    "status": "Favorável",
+    "parlamentarID": 249
+   },
+   "Gilson Campos": {
+    "status": "Favorável",
+    "parlamentarID": 253
+   },
+   "Senna": {
+    "status": "Favorável",
+    "parlamentarID": 254
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Lino Bispo": {
+    "status": "Favorável",
+    "parlamentarID": 45
+   },
+   "Sidney Campos": {
+    "status": "Favorável",
+    "parlamentarID": 251
+   },
+   "Marcão da Academia": {
+    "status": "Favorável",
+    "parlamentarID": 47
+   },
+   "Thomaz Henrique": {
+    "status": "Favorável",
+    "parlamentarID": 239
+   },
+   "Marcelo Garcia": {
+    "status": "Favorável",
+    "parlamentarID": 244
+   },
+   "Zé Luis": {
+    "status": "Favorável",
+    "parlamentarID": 237
+   }
+  },
+  "sessao_id": 2659,
+  "sessao_data": "17/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2659/sessao_2659_20261118140841525_cb3326b3.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": "16793/2026",
+  "assunto": "3) Processo nº 16793/2026 - Projeto de Lei nº 495/2026 - Autoria: Ver. Rafael Pascucci Autoriza o Poder Executivo a implantar pontos de ônibus sustentáveis no âmbito do Município de São José dos Campos.",
+  "resultado": "Aprovado por unanimidade",
+  "totais_pdf": {
+   "presentes": 20,
+   "favoraveis": 19,
+   "contrarios": 0,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Amélia Naomi": {
+    "status": "Favorável",
+    "parlamentarID": 35
+   },
+   "Milton Vieira Filho": {
+    "status": "Favorável",
+    "parlamentarID": 242
+   },
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Rafael Pascucci": {
+    "status": "Favorável",
+    "parlamentarID": 243
+   },
+   "Claudio Apolinario": {
+    "status": "Favorável",
+    "parlamentarID": 252
+   },
+   "Roberto Chagas": {
+    "status": "Favorável",
+    "parlamentarID": 240
+   },
+   "Fabião Zagueiro": {
+    "status": "Favorável",
+    "parlamentarID": 247
+   },
+   "Roberto do Eleven": {
+    "status": "Presidente",
+    "parlamentarID": 234
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Rogério da Acasem": {
+    "status": "Favorável",
+    "parlamentarID": 249
+   },
+   "Gilson Campos": {
+    "status": "Favorável",
+    "parlamentarID": 253
+   },
+   "Senna": {
+    "status": "Favorável",
+    "parlamentarID": 254
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Lino Bispo": {
+    "status": "Favorável",
+    "parlamentarID": 45
+   },
+   "Sidney Campos": {
+    "status": "Favorável",
+    "parlamentarID": 251
+   },
+   "Marcão da Academia": {
+    "status": "Favorável",
+    "parlamentarID": 47
+   },
+   "Thomaz Henrique": {
+    "status": "Favorável",
+    "parlamentarID": 239
+   },
+   "Marcelo Garcia": {
+    "status": "Favorável",
+    "parlamentarID": 244
+   },
+   "Zé Luis": {
+    "status": "Favorável",
+    "parlamentarID": 237
+   }
+  },
+  "sessao_id": 2659,
+  "sessao_data": "17/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2659/sessao_2659_20261118140841525_cb3326b3.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": "17766/2026",
+  "assunto": "4) Processo nº 17766/2026 - Projeto de Lei nº 518/2026 - Autoria: Ver. Roberto do Eleven Denomina a Travessa 1, do bairro Mato Dentro A, de Maria de Lourdes Guedes de Moura.",
+  "resultado": "Aprovado por unanimidade",
+  "totais_pdf": {
+   "presentes": 20,
+   "favoraveis": 19,
+   "contrarios": 0,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Amélia Naomi": {
+    "status": "Favorável",
+    "parlamentarID": 35
+   },
+   "Milton Vieira Filho": {
+    "status": "Favorável",
+    "parlamentarID": 242
+   },
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Rafael Pascucci": {
+    "status": "Favorável",
+    "parlamentarID": 243
+   },
+   "Claudio Apolinario": {
+    "status": "Favorável",
+    "parlamentarID": 252
+   },
+   "Roberto Chagas": {
+    "status": "Favorável",
+    "parlamentarID": 240
+   },
+   "Fabião Zagueiro": {
+    "status": "Favorável",
+    "parlamentarID": 247
+   },
+   "Roberto do Eleven": {
+    "status": "Presidente",
+    "parlamentarID": 234
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Rogério da Acasem": {
+    "status": "Favorável",
+    "parlamentarID": 249
+   },
+   "Gilson Campos": {
+    "status": "Favorável",
+    "parlamentarID": 253
+   },
+   "Senna": {
+    "status": "Favorável",
+    "parlamentarID": 254
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Lino Bispo": {
+    "status": "Favorável",
+    "parlamentarID": 45
+   },
+   "Sidney Campos": {
+    "status": "Favorável",
+    "parlamentarID": 251
+   },
+   "Marcão da Academia": {
+    "status": "Favorável",
+    "parlamentarID": 47
+   },
+   "Thomaz Henrique": {
+    "status": "Favorável",
+    "parlamentarID": 239
+   },
+   "Marcelo Garcia": {
+    "status": "Favorável",
+    "parlamentarID": 244
+   },
+   "Zé Luis": {
+    "status": "Favorável",
+    "parlamentarID": 237
+   }
+  },
+  "sessao_id": 2659,
+  "sessao_data": "17/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2659/sessao_2659_20261118140841525_cb3326b3.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": null,
+  "assunto": "1) Votação das atas constantes da Pauta da 64ª Sessão Ordinária Ata Legal e Anais da 61ª Sessão Ordinária realizada em 5 de novembro de 2026 Ata Legal e Anais da 62ª Sessão Ordinária realizada em 10 de novembro de 2026",
+  "resultado": "Aprovadas por unanimidade",
+  "totais_pdf": {
+   "presentes": 20,
+   "favoraveis": 19,
+   "contrarios": 0,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Amélia Naomi": {
+    "status": "Favorável",
+    "parlamentarID": 35
+   },
+   "Milton Vieira Filho": {
+    "status": "Favorável",
+    "parlamentarID": 242
+   },
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Rafael Pascucci": {
+    "status": "Favorável",
+    "parlamentarID": 243
+   },
+   "Claudio Apolinario": {
+    "status": "Favorável",
+    "parlamentarID": 252
+   },
+   "Roberto Chagas": {
+    "status": "Favorável",
+    "parlamentarID": 240
+   },
+   "Fabião Zagueiro": {
+    "status": "Favorável",
+    "parlamentarID": 247
+   },
+   "Roberto do Eleven": {
+    "status": "Presidente",
+    "parlamentarID": 234
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Rogério da Acasem": {
+    "status": "Favorável",
+    "parlamentarID": 249
+   },
+   "Gilson Campos": {
+    "status": "Favorável",
+    "parlamentarID": 253
+   },
+   "Senna": {
+    "status": "Favorável",
+    "parlamentarID": 254
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Lino Bispo": {
+    "status": "Favorável",
+    "parlamentarID": 45
+   },
+   "Sidney Campos": {
+    "status": "Favorável",
+    "parlamentarID": 251
+   },
+   "Marcão da Academia": {
+    "status": "Favorável",
+    "parlamentarID": 47
+   },
+   "Thomaz Henrique": {
+    "status": "Favorável",
+    "parlamentarID": 239
+   },
+   "Marcelo Garcia": {
+    "status": "Favorável",
+    "parlamentarID": 244
+   },
+   "Zé Luis": {
+    "status": "Favorável",
+    "parlamentarID": 237
+   }
+  },
+  "sessao_id": 2660,
+  "sessao_data": "17/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2660/sessao_2660_20261118140717132_ca0b6bd6.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": null,
+  "assunto": "2) Requerimento nº 4284/2026 - Autoria: Ver.ª Juliana Fraga Requer à Prefeitura Municipal informações sobre o diagnóstico, as medidas adotadas e a avaliação das ações municipais relacionadas ao aumento dos registros de homicídio doloso e lesão corporal dolosa em São José dos Campos.",
+  "resultado": "Rejeitado",
+  "totais_pdf": {
+   "presentes": 20,
+   "favoraveis": 6,
+   "contrarios": 13,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Amélia Naomi": {
+    "status": "Favorável",
+    "parlamentarID": 35
+   },
+   "Milton Vieira Filho": {
+    "status": "Contrário",
+    "parlamentarID": 242
+   },
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Rafael Pascucci": {
+    "status": "Contrário",
+    "parlamentarID": 243
+   },
+   "Claudio Apolinario": {
+    "status": "Contrário",
+    "parlamentarID": 252
+   },
+   "Roberto Chagas": {
+    "status": "Contrário",
+    "parlamentarID": 240
+   },
+   "Fabião Zagueiro": {
+    "status": "Contrário",
+    "parlamentarID": 247
+   },
+   "Roberto do Eleven": {
+    "status": "Presidente",
+    "parlamentarID": 234
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Rogério da Acasem": {
+    "status": "Contrário",
+    "parlamentarID": 249
+   },
+   "Gilson Campos": {
+    "status": "Contrário",
+    "parlamentarID": 253
+   },
+   "Senna": {
+    "status": "Contrário",
+    "parlamentarID": 254
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Lino Bispo": {
+    "status": "Contrário",
+    "parlamentarID": 45
+   },
+   "Sidney Campos": {
+    "status": "Contrário",
+    "parlamentarID": 251
+   },
+   "Marcão da Academia": {
+    "status": "Contrário",
+    "parlamentarID": 47
+   },
+   "Thomaz Henrique": {
+    "status": "Favorável",
+    "parlamentarID": 239
+   },
+   "Marcelo Garcia": {
+    "status": "Contrário",
+    "parlamentarID": 244
+   },
+   "Zé Luis": {
+    "status": "Contrário",
+    "parlamentarID": 237
+   }
+  },
+  "sessao_id": 2660,
+  "sessao_data": "17/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2660/sessao_2660_20261118140717132_ca0b6bd6.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": null,
+  "assunto": "3) Requerimento nº 4320/2026 - Autoria: Ver. Sérgio Camargo Requer à Prefeitura Municipal informações sobre a execução do Contrato nº 016/2025, celebrado com a empresa VERDAM LTDA, as irregularidades contratuais apuradas no Processo de Penalidade nº 58.285/2026 e as providências administrativas adotadas.",
+  "resultado": "Rejeitado",
+  "totais_pdf": {
+   "presentes": 20,
+   "favoraveis": 9,
+   "contrarios": 10,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Amélia Naomi": {
+    "status": "Favorável",
+    "parlamentarID": 35
+   },
+   "Milton Vieira Filho": {
+    "status": "Contrário",
+    "parlamentarID": 242
+   },
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Rafael Pascucci": {
+    "status": "Contrário",
+    "parlamentarID": 243
+   },
+   "Claudio Apolinario": {
+    "status": "Contrário",
+    "parlamentarID": 252
+   },
+   "Roberto Chagas": {
+    "status": "Favorável",
+    "parlamentarID": 240
+   },
+   "Fabião Zagueiro": {
+    "status": "Contrário",
+    "parlamentarID": 247
+   },
+   "Roberto do Eleven": {
+    "status": "Presidente",
+    "parlamentarID": 234
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Rogério da Acasem": {
+    "status": "Contrário",
+    "parlamentarID": 249
+   },
+   "Gilson Campos": {
+    "status": "Contrário",
+    "parlamentarID": 253
+   },
+   "Senna": {
+    "status": "Favorável",
+    "parlamentarID": 254
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Lino Bispo": {
+    "status": "Favorável",
+    "parlamentarID": 45
+   },
+   "Sidney Campos": {
+    "status": "Contrário",
+    "parlamentarID": 251
+   },
+   "Marcão da Academia": {
+    "status": "Contrário",
+    "parlamentarID": 47
+   },
+   "Thomaz Henrique": {
+    "status": "Favorável",
+    "parlamentarID": 239
+   },
+   "Marcelo Garcia": {
+    "status": "Contrário",
+    "parlamentarID": 244
+   },
+   "Zé Luis": {
+    "status": "Contrário",
+    "parlamentarID": 237
+   }
+  },
+  "sessao_id": 2660,
+  "sessao_data": "17/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2660/sessao_2660_20261118140717132_ca0b6bd6.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": null,
+  "assunto": "4) Requerimento nº 4321/2026 - Autoria: Ver. Carlos Abranches Requer à Prefeitura Municipal informações sobre o resultado financeiro do exercício de 2025, a evolução patrimonial e as projeções de sustentabilidade financeira e previdenciária do Instituto de Previdência do Servidor Municipal (IPSM).",
+  "resultado": "Rejeitado",
+  "totais_pdf": {
+   "presentes": 20,
+   "favoraveis": 6,
+   "contrarios": 13,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Amélia Naomi": {
+    "status": "Favorável",
+    "parlamentarID": 35
+   },
+   "Milton Vieira Filho": {
+    "status": "Contrário",
+    "parlamentarID": 242
+   },
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Rafael Pascucci": {
+    "status": "Contrário",
+    "parlamentarID": 243
+   },
+   "Claudio Apolinario": {
+    "status": "Contrário",
+    "parlamentarID": 252
+   },
+   "Roberto Chagas": {
+    "status": "Contrário",
+    "parlamentarID": 240
+   },
+   "Fabião Zagueiro": {
+    "status": "Contrário",
+    "parlamentarID": 247
+   },
+   "Roberto do Eleven": {
+    "status": "Presidente",
+    "parlamentarID": 234
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Rogério da Acasem": {
+    "status": "Contrário",
+    "parlamentarID": 249
+   },
+   "Gilson Campos": {
+    "status": "Contrário",
+    "parlamentarID": 253
+   },
+   "Senna": {
+    "status": "Contrário",
+    "parlamentarID": 254
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Lino Bispo": {
+    "status": "Contrário",
+    "parlamentarID": 45
+   },
+   "Sidney Campos": {
+    "status": "Contrário",
+    "parlamentarID": 251
+   },
+   "Marcão da Academia": {
+    "status": "Contrário",
+    "parlamentarID": 47
+   },
+   "Thomaz Henrique": {
+    "status": "Favorável",
+    "parlamentarID": 239
+   },
+   "Marcelo Garcia": {
+    "status": "Contrário",
+    "parlamentarID": 244
+   },
+   "Zé Luis": {
+    "status": "Contrário",
+    "parlamentarID": 237
+   }
+  },
+  "sessao_id": 2660,
+  "sessao_data": "17/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2660/sessao_2660_20261118140717132_ca0b6bd6.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": null,
+  "assunto": "5) Votação em Bloco dos demais itens constantes da Pauta da 64ª Sessão Ordinária.",
+  "resultado": "Aprovadas por unanimidade",
+  "totais_pdf": {
+   "presentes": 20,
+   "favoraveis": 19,
+   "contrarios": 0,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Amélia Naomi": {
+    "status": "Favorável",
+    "parlamentarID": 35
+   },
+   "Milton Vieira Filho": {
+    "status": "Favorável",
+    "parlamentarID": 242
+   },
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Rafael Pascucci": {
+    "status": "Favorável",
+    "parlamentarID": 243
+   },
+   "Claudio Apolinario": {
+    "status": "Favorável",
+    "parlamentarID": 252
+   },
+   "Roberto Chagas": {
+    "status": "Favorável",
+    "parlamentarID": 240
+   },
+   "Fabião Zagueiro": {
+    "status": "Favorável",
+    "parlamentarID": 247
+   },
+   "Roberto do Eleven": {
+    "status": "Presidente",
+    "parlamentarID": 234
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Rogério da Acasem": {
+    "status": "Favorável",
+    "parlamentarID": 249
+   },
+   "Gilson Campos": {
+    "status": "Favorável",
+    "parlamentarID": 253
+   },
+   "Senna": {
+    "status": "Favorável",
+    "parlamentarID": 254
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Lino Bispo": {
+    "status": "Favorável",
+    "parlamentarID": 45
+   },
+   "Sidney Campos": {
+    "status": "Favorável",
+    "parlamentarID": 251
+   },
+   "Marcão da Academia": {
+    "status": "Favorável",
+    "parlamentarID": 47
+   },
+   "Thomaz Henrique": {
+    "status": "Favorável",
+    "parlamentarID": 239
+   },
+   "Marcelo Garcia": {
+    "status": "Favorável",
+    "parlamentarID": 244
+   },
+   "Zé Luis": {
+    "status": "Favorável",
+    "parlamentarID": 237
+   }
+  },
+  "sessao_id": 2660,
+  "sessao_data": "17/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2660/sessao_2660_20261118140717132_ca0b6bd6.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": "18078/2026",
+  "assunto": "1) Tramitação da Emenda nº 1, de autoria do Ver. Rogério da Acasem, ao Processo nº 18078/2026 - Projeto de Lei nº 521/2026- Autoria: Ver. Rogério da Acasem Adequa a propositura às normas da técnica legislativa e cadastro imobiliário municipal.",
+  "resultado": "Aprovada por unanimidade",
+  "totais_pdf": {
+   "presentes": 18,
+   "favoraveis": 18,
+   "contrarios": 0,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Renato Santiago": {
+    "status": "Favorável",
+    "parlamentarID": 245
+   },
+   "Fabião Zagueiro": {
+    "status": "Favorável",
+    "parlamentarID": 247
+   },
+   "Roberto Chagas": {
+    "status": "Favorável",
+    "parlamentarID": 240
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Roberto do Eleven": {
+    "status": "Favorável",
+    "parlamentarID": 234
+   },
+   "Gilson Campos": {
+    "status": "Favorável",
+    "parlamentarID": 253
+   },
+   "Rogério da Acasem": {
+    "status": "Favorável",
+    "parlamentarID": 249
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Senna": {
+    "status": "Favorável",
+    "parlamentarID": 254
+   },
+   "Lino Bispo": {
+    "status": "Favorável",
+    "parlamentarID": 45
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Marcão da Academia": {
+    "status": "Favorável",
+    "parlamentarID": 47
+   },
+   "Sidney Campos": {
+    "status": "Favorável",
+    "parlamentarID": 251
+   },
+   "Marcelo Garcia": {
+    "status": "Favorável",
+    "parlamentarID": 244
+   },
+   "Thomaz Henrique": {
+    "status": "Favorável",
+    "parlamentarID": 239
+   },
+   "Milton Vieira Filho": {
+    "status": "Favorável",
+    "parlamentarID": 242
+   },
+   "Zé Luis": {
+    "status": "Favorável",
+    "parlamentarID": 237
+   }
+  },
+  "sessao_id": 2658,
+  "sessao_data": "12/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2658/sessao_2658_20261116080525273_5f2d40ca.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": "7034/2026",
+  "assunto": "2) Processo nº 7034/2026 - Projeto de Lei nº 243/2026 - Autoria: Ver. Senna Dispõe sobre a disponibilização de adestrador ou profissional especializado em comportamento animal nos Espaços Caninos públicos do Município de São José dos Campos, e dá outras providências.",
+  "resultado": "Aprovado por unanimidade",
+  "totais_pdf": {
+   "presentes": 18,
+   "favoraveis": 17,
+   "contrarios": 0,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Renato Santiago": {
+    "status": "Favorável",
+    "parlamentarID": 245
+   },
+   "Fabião Zagueiro": {
+    "status": "Favorável",
+    "parlamentarID": 247
+   },
+   "Roberto Chagas": {
+    "status": "Favorável",
+    "parlamentarID": 240
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Roberto do Eleven": {
+    "status": "Presidente",
+    "parlamentarID": 234
+   },
+   "Gilson Campos": {
+    "status": "Favorável",
+    "parlamentarID": 253
+   },
+   "Rogério da Acasem": {
+    "status": "Favorável",
+    "parlamentarID": 249
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Senna": {
+    "status": "Favorável",
+    "parlamentarID": 254
+   },
+   "Lino Bispo": {
+    "status": "Favorável",
+    "parlamentarID": 45
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Marcão da Academia": {
+    "status": "Favorável",
+    "parlamentarID": 47
+   },
+   "Sidney Campos": {
+    "status": "Favorável",
+    "parlamentarID": 251
+   },
+   "Marcelo Garcia": {
+    "status": "Favorável",
+    "parlamentarID": 244
+   },
+   "Thomaz Henrique": {
+    "status": "Favorável",
+    "parlamentarID": 239
+   },
+   "Milton Vieira Filho": {
+    "status": "Favorável",
+    "parlamentarID": 242
+   },
+   "Zé Luis": {
+    "status": "Favorável",
+    "parlamentarID": 237
+   }
+  },
+  "sessao_id": 2658,
+  "sessao_data": "12/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2658/sessao_2658_20261116080525273_5f2d40ca.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": "16029/2026",
+  "assunto": "3) Processo nº 16029/2026 - Projeto de Lei nº 476/2026 - Autoria: Ver. Lino Bispo Denomina de Eliza Aparecida dos Santos a rua 34 do Residencial Parque da Floresta.",
+  "resultado": "Aprovado por unanimidade",
+  "totais_pdf": {
+   "presentes": 18,
+   "favoraveis": 17,
+   "contrarios": 0,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Renato Santiago": {
+    "status": "Favorável",
+    "parlamentarID": 245
+   },
+   "Fabião Zagueiro": {
+    "status": "Favorável",
+    "parlamentarID": 247
+   },
+   "Roberto Chagas": {
+    "status": "Favorável",
+    "parlamentarID": 240
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Roberto do Eleven": {
+    "status": "Presidente",
+    "parlamentarID": 234
+   },
+   "Gilson Campos": {
+    "status": "Favorável",
+    "parlamentarID": 253
+   },
+   "Rogério da Acasem": {
+    "status": "Favorável",
+    "parlamentarID": 249
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Senna": {
+    "status": "Favorável",
+    "parlamentarID": 254
+   },
+   "Lino Bispo": {
+    "status": "Favorável",
+    "parlamentarID": 45
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Marcão da Academia": {
+    "status": "Favorável",
+    "parlamentarID": 47
+   },
+   "Sidney Campos": {
+    "status": "Favorável",
+    "parlamentarID": 251
+   },
+   "Marcelo Garcia": {
+    "status": "Favorável",
+    "parlamentarID": 244
+   },
+   "Thomaz Henrique": {
+    "status": "Favorável",
+    "parlamentarID": 239
+   },
+   "Milton Vieira Filho": {
+    "status": "Favorável",
+    "parlamentarID": 242
+   },
+   "Zé Luis": {
+    "status": "Favorável",
+    "parlamentarID": 237
+   }
+  },
+  "sessao_id": 2658,
+  "sessao_data": "12/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2658/sessao_2658_20261116080525273_5f2d40ca.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": "7494/2026",
+  "assunto": "4) Processo nº 7494/2026 - Projeto de Lei nº 256/2026 - Autoria: Ver. Rogério da ACASEM Autoriza o Poder Executivo a instituir as Olimpíadas Municipais de Matemática de São José dos Campos e dá outras providências.",
+  "resultado": "Aprovado por unanimidade",
+  "totais_pdf": {
+   "presentes": 18,
+   "favoraveis": 17,
+   "contrarios": 0,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Renato Santiago": {
+    "status": "Favorável",
+    "parlamentarID": 245
+   },
+   "Fabião Zagueiro": {
+    "status": "Favorável",
+    "parlamentarID": 247
+   },
+   "Roberto Chagas": {
+    "status": "Favorável",
+    "parlamentarID": 240
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Roberto do Eleven": {
+    "status": "Presidente",
+    "parlamentarID": 234
+   },
+   "Gilson Campos": {
+    "status": "Favorável",
+    "parlamentarID": 253
+   },
+   "Rogério da Acasem": {
+    "status": "Favorável",
+    "parlamentarID": 249
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Senna": {
+    "status": "Favorável",
+    "parlamentarID": 254
+   },
+   "Lino Bispo": {
+    "status": "Favorável",
+    "parlamentarID": 45
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Marcão da Academia": {
+    "status": "Favorável",
+    "parlamentarID": 47
+   },
+   "Sidney Campos": {
+    "status": "Favorável",
+    "parlamentarID": 251
+   },
+   "Marcelo Garcia": {
+    "status": "Favorável",
+    "parlamentarID": 244
+   },
+   "Thomaz Henrique": {
+    "status": "Favorável",
+    "parlamentarID": 239
+   },
+   "Milton Vieira Filho": {
+    "status": "Favorável",
+    "parlamentarID": 242
+   },
+   "Zé Luis": {
+    "status": "Favorável",
+    "parlamentarID": 237
+   }
+  },
+  "sessao_id": 2658,
+  "sessao_data": "12/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2658/sessao_2658_20261116080525273_5f2d40ca.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": "15806/2026",
+  "assunto": "5) Processo nº 15806/2026 - Projeto de Decreto Legislativo nº 44/2026 - Autoria: Ver. Renato Santiago",
+  "resultado": "Aprovado",
+  "totais_pdf": {
+   "presentes": 18,
+   "favoraveis": 18,
+   "contrarios": 0,
+   "abstencoes": 0
+  },
+  "secreta": true,
+  "votos": {},
+  "sessao_id": 2658,
+  "sessao_data": "12/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2658/sessao_2658_20261116080525273_5f2d40ca.pdf?identificador=30003A005300",
+  "conferencia": "secreta_sem_voto_nominal"
+ },
+ {
+  "processo": "16720/2026",
+  "assunto": "6) Processo nº 16720/2026 - Projeto de Lei nº 493/2026 - Autoria: Ver. Zé Luis Institui programa de educação ambiental e sustentabilidade nas escolas públicas municipais, com utilização de sistemas de biodigestão.",
+  "resultado": "Aprovado por unanimidade",
+  "totais_pdf": {
+   "presentes": 18,
+   "favoraveis": 17,
+   "contrarios": 0,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Renato Santiago": {
+    "status": "Favorável",
+    "parlamentarID": 245
+   },
+   "Fabião Zagueiro": {
+    "status": "Favorável",
+    "parlamentarID": 247
+   },
+   "Roberto Chagas": {
+    "status": "Favorável",
+    "parlamentarID": 240
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Roberto do Eleven": {
+    "status": "Presidente",
+    "parlamentarID": 234
+   },
+   "Gilson Campos": {
+    "status": "Favorável",
+    "parlamentarID": 253
+   },
+   "Rogério da Acasem": {
+    "status": "Favorável",
+    "parlamentarID": 249
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Senna": {
+    "status": "Favorável",
+    "parlamentarID": 254
+   },
+   "Lino Bispo": {
+    "status": "Favorável",
+    "parlamentarID": 45
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Marcão da Academia": {
+    "status": "Favorável",
+    "parlamentarID": 47
+   },
+   "Sidney Campos": {
+    "status": "Favorável",
+    "parlamentarID": 251
+   },
+   "Marcelo Garcia": {
+    "status": "Favorável",
+    "parlamentarID": 244
+   },
+   "Thomaz Henrique": {
+    "status": "Favorável",
+    "parlamentarID": 239
+   },
+   "Milton Vieira Filho": {
+    "status": "Favorável",
+    "parlamentarID": 242
+   },
+   "Zé Luis": {
+    "status": "Favorável",
+    "parlamentarID": 237
+   }
+  },
+  "sessao_id": 2658,
+  "sessao_data": "12/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2658/sessao_2658_20261116080525273_5f2d40ca.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": "19545/2026",
+  "assunto": "7) Processo nº 19545/2026 - Projeto de Decreto Legislativo nº 57/2026 - Autoria: Ver. Roberto do Eleven Concede o título de Cidadão Joseense ao Doutor Márcio Leite Fontoura.",
+  "resultado": "Aprovado",
+  "totais_pdf": {
+   "presentes": 18,
+   "favoraveis": 18,
+   "contrarios": 0,
+   "abstencoes": 0
+  },
+  "secreta": true,
+  "votos": {},
+  "sessao_id": 2658,
+  "sessao_data": "12/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2658/sessao_2658_20261116080525273_5f2d40ca.pdf?identificador=30003A005300",
+  "conferencia": "secreta_sem_voto_nominal"
+ },
+ {
+  "processo": "20901/2026",
+  "assunto": "8) Processo nº 20901/2026 - Requerimento nº 4274/2026 - Autoria: Ver. Renato Santiago Requer autorização plenária para representar essa Edilidade, sem ônus, no dia 17 de novembro de 2026, na Câmara dos Deputados em Brasília/DF.",
+  "resultado": "Aprovado por unanimidade",
+  "totais_pdf": {
+   "presentes": 18,
+   "favoraveis": 17,
+   "contrarios": 0,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Renato Santiago": {
+    "status": "Favorável",
+    "parlamentarID": 245
+   },
+   "Fabião Zagueiro": {
+    "status": "Favorável",
+    "parlamentarID": 247
+   },
+   "Roberto Chagas": {
+    "status": "Favorável",
+    "parlamentarID": 240
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Roberto do Eleven": {
+    "status": "Presidente",
+    "parlamentarID": 234
+   },
+   "Gilson Campos": {
+    "status": "Favorável",
+    "parlamentarID": 253
+   },
+   "Rogério da Acasem": {
+    "status": "Favorável",
+    "parlamentarID": 249
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Senna": {
+    "status": "Favorável",
+    "parlamentarID": 254
+   },
+   "Lino Bispo": {
+    "status": "Favorável",
+    "parlamentarID": 45
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Marcão da Academia": {
+    "status": "Favorável",
+    "parlamentarID": 47
+   },
+   "Sidney Campos": {
+    "status": "Favorável",
+    "parlamentarID": 251
+   },
+   "Marcelo Garcia": {
+    "status": "Favorável",
+    "parlamentarID": 244
+   },
+   "Thomaz Henrique": {
+    "status": "Favorável",
+    "parlamentarID": 239
+   },
+   "Milton Vieira Filho": {
+    "status": "Favorável",
+    "parlamentarID": 242
+   },
+   "Zé Luis": {
+    "status": "Favorável",
+    "parlamentarID": 237
+   }
+  },
+  "sessao_id": 2658,
+  "sessao_data": "12/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2658/sessao_2658_20261116080525273_5f2d40ca.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": null,
+  "assunto": "1) Votação das atas constantes da Pauta da 62ª Sessão Ordinária Ata Legal e Anais da 58ª Sessão Ordinária realizada em 22 de outubro de 2026 Ata Legal e Anais da 59ª Sessão Ordinária realizada em 27 de outubro de 2026 Ata Legal e Anais da 60ª Sessão Ordinária realizada em 27 de outubro de 2026",
+  "resultado": "Aprovadas por unanimidade",
+  "totais_pdf": {
+   "presentes": 19,
+   "favoraveis": 18,
+   "contrarios": 0,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Renato Santiago": {
+    "status": "Favorável",
+    "parlamentarID": 245
+   },
+   "Claudio Apolinario": {
+    "status": "Favorável",
+    "parlamentarID": 252
+   },
+   "Roberto Chagas": {
+    "status": "Favorável",
+    "parlamentarID": 240
+   },
+   "Fabião Zagueiro": {
+    "status": "Favorável",
+    "parlamentarID": 247
+   },
+   "Roberto do Eleven": {
+    "status": "Presidente",
+    "parlamentarID": 234
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Rogério da Acasem": {
+    "status": "Favorável",
+    "parlamentarID": 249
+   },
+   "Gilson Campos": {
+    "status": "Favorável",
+    "parlamentarID": 253
+   },
+   "Senna": {
+    "status": "Favorável",
+    "parlamentarID": 254
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Lino Bispo": {
+    "status": "Favorável",
+    "parlamentarID": 45
+   },
+   "Sidney Campos": {
+    "status": "Favorável",
+    "parlamentarID": 251
+   },
+   "Marcão da Academia": {
+    "status": "Favorável",
+    "parlamentarID": 47
+   },
+   "Thomaz Henrique": {
+    "status": "Favorável",
+    "parlamentarID": 239
+   },
+   "Marcelo Garcia": {
+    "status": "Favorável",
+    "parlamentarID": 244
+   },
+   "Zé Luis": {
+    "status": "Favorável",
+    "parlamentarID": 237
+   },
+   "Milton Vieira Filho": {
+    "status": "Favorável",
+    "parlamentarID": 242
+   }
+  },
+  "sessao_id": 2657,
+  "sessao_data": "10/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2657/sessao_2657_20261111165442881_6d0ee904.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": null,
+  "assunto": "2) Requerimento nº 4162/2026 - Autoria: Ver. Sérgio Camargo Requer à Prefeitura Municipal informações sobre o Credenciamento nº 003/SS/2026, destinado à contratação de empresas para prestação de serviços de enfermagem na Atenção Primária à Saúde, abrangendo sua fundamentação, dimensionamento de pessoal, custos, critérios de contratação e mecanismos de fiscalização.",
+  "resultado": "Rejeitado",
+  "totais_pdf": {
+   "presentes": 19,
+   "favoraveis": 8,
+   "contrarios": 10,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Renato Santiago": {
+    "status": "Contrário",
+    "parlamentarID": 245
+   },
+   "Claudio Apolinario": {
+    "status": "Contrário",
+    "parlamentarID": 252
+   },
+   "Roberto Chagas": {
+    "status": "Favorável",
+    "parlamentarID": 240
+   },
+   "Fabião Zagueiro": {
+    "status": "Contrário",
+    "parlamentarID": 247
+   },
+   "Roberto do Eleven": {
+    "status": "Presidente",
+    "parlamentarID": 234
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Rogério da Acasem": {
+    "status": "Contrário",
+    "parlamentarID": 249
+   },
+   "Gilson Campos": {
+    "status": "Contrário",
+    "parlamentarID": 253
+   },
+   "Senna": {
+    "status": "Favorável",
+    "parlamentarID": 254
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Lino Bispo": {
+    "status": "Favorável",
+    "parlamentarID": 45
+   },
+   "Sidney Campos": {
+    "status": "Contrário",
+    "parlamentarID": 251
+   },
+   "Marcão da Academia": {
+    "status": "Contrário",
+    "parlamentarID": 47
+   },
+   "Thomaz Henrique": {
+    "status": "Favorável",
+    "parlamentarID": 239
+   },
+   "Marcelo Garcia": {
+    "status": "Contrário",
+    "parlamentarID": 244
+   },
+   "Zé Luis": {
+    "status": "Contrário",
+    "parlamentarID": 237
+   },
+   "Milton Vieira Filho": {
+    "status": "Contrário",
+    "parlamentarID": 242
+   }
+  },
+  "sessao_id": 2657,
+  "sessao_data": "10/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2657/sessao_2657_20261111165442881_6d0ee904.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": null,
+  "assunto": "3) Requerimento nº 4177/2026 - Autoria: Ver. Carlos Abranches Requer à Prefeitura Municipal informações sobre a regularidade da construção de estrutura destinada à instalação de antena de telefonia celular na Rua Jayme Pinto da Cunha, nº 41, no bairro Parque Residencial Flamboyant.",
+  "resultado": "Rejeitado",
+  "totais_pdf": {
+   "presentes": 19,
+   "favoraveis": 5,
+   "contrarios": 13,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Renato Santiago": {
+    "status": "Contrário",
+    "parlamentarID": 245
+   },
+   "Claudio Apolinario": {
+    "status": "Contrário",
+    "parlamentarID": 252
+   },
+   "Roberto Chagas": {
+    "status": "Contrário",
+    "parlamentarID": 240
+   },
+   "Fabião Zagueiro": {
+    "status": "Contrário",
+    "parlamentarID": 247
+   },
+   "Roberto do Eleven": {
+    "status": "Presidente",
+    "parlamentarID": 234
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Rogério da Acasem": {
+    "status": "Contrário",
+    "parlamentarID": 249
+   },
+   "Gilson Campos": {
+    "status": "Contrário",
+    "parlamentarID": 253
+   },
+   "Senna": {
+    "status": "Contrário",
+    "parlamentarID": 254
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Lino Bispo": {
+    "status": "Contrário",
+    "parlamentarID": 45
+   },
+   "Sidney Campos": {
+    "status": "Contrário",
+    "parlamentarID": 251
+   },
+   "Marcão da Academia": {
+    "status": "Contrário",
+    "parlamentarID": 47
+   },
+   "Thomaz Henrique": {
+    "status": "Favorável",
+    "parlamentarID": 239
+   },
+   "Marcelo Garcia": {
+    "status": "Contrário",
+    "parlamentarID": 244
+   },
+   "Zé Luis": {
+    "status": "Contrário",
+    "parlamentarID": 237
+   },
+   "Milton Vieira Filho": {
+    "status": "Contrário",
+    "parlamentarID": 242
+   }
+  },
+  "sessao_id": 2657,
+  "sessao_data": "10/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2657/sessao_2657_20261111165442881_6d0ee904.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": null,
+  "assunto": "4) Requerimento nº 4179/2026 - Autoria: Ver. Carlos Abranches Requer à Prefeitura Municipal informações sobre a regularidade das obras de reforma, o licenciamento e a atividade comercial prevista para o imóvel localizado na Avenida Barão do Rio Branco, nº 98, no bairro Jardim Esplanada.",
+  "resultado": "Rejeitado",
+  "totais_pdf": {
+   "presentes": 19,
+   "favoraveis": 5,
+   "contrarios": 13,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Renato Santiago": {
+    "status": "Contrário",
+    "parlamentarID": 245
+   },
+   "Claudio Apolinario": {
+    "status": "Contrário",
+    "parlamentarID": 252
+   },
+   "Roberto Chagas": {
+    "status": "Contrário",
+    "parlamentarID": 240
+   },
+   "Fabião Zagueiro": {
+    "status": "Contrário",
+    "parlamentarID": 247
+   },
+   "Roberto do Eleven": {
+    "status": "Presidente",
+    "parlamentarID": 234
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Rogério da Acasem": {
+    "status": "Contrário",
+    "parlamentarID": 249
+   },
+   "Gilson Campos": {
+    "status": "Contrário",
+    "parlamentarID": 253
+   },
+   "Senna": {
+    "status": "Contrário",
+    "parlamentarID": 254
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Lino Bispo": {
+    "status": "Contrário",
+    "parlamentarID": 45
+   },
+   "Sidney Campos": {
+    "status": "Contrário",
+    "parlamentarID": 251
+   },
+   "Marcão da Academia": {
+    "status": "Contrário",
+    "parlamentarID": 47
+   },
+   "Thomaz Henrique": {
+    "status": "Favorável",
+    "parlamentarID": 239
+   },
+   "Marcelo Garcia": {
+    "status": "Contrário",
+    "parlamentarID": 244
+   },
+   "Zé Luis": {
+    "status": "Contrário",
+    "parlamentarID": 237
+   },
+   "Milton Vieira Filho": {
+    "status": "Contrário",
+    "parlamentarID": 242
+   }
+  },
+  "sessao_id": 2657,
+  "sessao_data": "10/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2657/sessao_2657_20261111165442881_6d0ee904.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": null,
+  "assunto": "5) Requerimento nº 4182/2026 - Autoria: Ver. Carlos Abranches Requer à Prefeitura Municipal informações acerca da ausência de transporte público no bairro Rio Comprido.",
+  "resultado": "Rejeitado",
+  "totais_pdf": {
+   "presentes": 19,
+   "favoraveis": 5,
+   "contrarios": 13,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Renato Santiago": {
+    "status": "Contrário",
+    "parlamentarID": 245
+   },
+   "Claudio Apolinario": {
+    "status": "Contrário",
+    "parlamentarID": 252
+   },
+   "Roberto Chagas": {
+    "status": "Contrário",
+    "parlamentarID": 240
+   },
+   "Fabião Zagueiro": {
+    "status": "Contrário",
+    "parlamentarID": 247
+   },
+   "Roberto do Eleven": {
+    "status": "Presidente",
+    "parlamentarID": 234
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Rogério da Acasem": {
+    "status": "Contrário",
+    "parlamentarID": 249
+   },
+   "Gilson Campos": {
+    "status": "Contrário",
+    "parlamentarID": 253
+   },
+   "Senna": {
+    "status": "Contrário",
+    "parlamentarID": 254
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Lino Bispo": {
+    "status": "Contrário",
+    "parlamentarID": 45
+   },
+   "Sidney Campos": {
+    "status": "Contrário",
+    "parlamentarID": 251
+   },
+   "Marcão da Academia": {
+    "status": "Contrário",
+    "parlamentarID": 47
+   },
+   "Thomaz Henrique": {
+    "status": "Favorável",
+    "parlamentarID": 239
+   },
+   "Marcelo Garcia": {
+    "status": "Contrário",
+    "parlamentarID": 244
+   },
+   "Zé Luis": {
+    "status": "Contrário",
+    "parlamentarID": 237
+   },
+   "Milton Vieira Filho": {
+    "status": "Contrário",
+    "parlamentarID": 242
+   }
+  },
+  "sessao_id": 2657,
+  "sessao_data": "10/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2657/sessao_2657_20261111165442881_6d0ee904.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": null,
+  "assunto": "6) Requerimento nº 4197/2026 - Autoria: Ver.ª Juliana Fraga Requer à Prefeitura Municipal informações sobre o possível impacto da instituição do piso salarial dos profissionais de apoio da educação na rede municipal.",
+  "resultado": "Rejeitado",
+  "totais_pdf": {
+   "presentes": 19,
+   "favoraveis": 5,
+   "contrarios": 13,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Renato Santiago": {
+    "status": "Contrário",
+    "parlamentarID": 245
+   },
+   "Claudio Apolinario": {
+    "status": "Contrário",
+    "parlamentarID": 252
+   },
+   "Roberto Chagas": {
+    "status": "Contrário",
+    "parlamentarID": 240
+   },
+   "Fabião Zagueiro": {
+    "status": "Contrário",
+    "parlamentarID": 247
+   },
+   "Roberto do Eleven": {
+    "status": "Presidente",
+    "parlamentarID": 234
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Rogério da Acasem": {
+    "status": "Contrário",
+    "parlamentarID": 249
+   },
+   "Gilson Campos": {
+    "status": "Contrário",
+    "parlamentarID": 253
+   },
+   "Senna": {
+    "status": "Contrário",
+    "parlamentarID": 254
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Lino Bispo": {
+    "status": "Contrário",
+    "parlamentarID": 45
+   },
+   "Sidney Campos": {
+    "status": "Contrário",
+    "parlamentarID": 251
+   },
+   "Marcão da Academia": {
+    "status": "Contrário",
+    "parlamentarID": 47
+   },
+   "Thomaz Henrique": {
+    "status": "Favorável",
+    "parlamentarID": 239
+   },
+   "Marcelo Garcia": {
+    "status": "Contrário",
+    "parlamentarID": 244
+   },
+   "Zé Luis": {
+    "status": "Contrário",
+    "parlamentarID": 237
+   },
+   "Milton Vieira Filho": {
+    "status": "Contrário",
+    "parlamentarID": 242
+   }
+  },
+  "sessao_id": 2657,
+  "sessao_data": "10/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2657/sessao_2657_20261111165442881_6d0ee904.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": null,
+  "assunto": "7) Requerimento nº 4218/2026 - Autoria: Ver.ª Juliana Fraga Requer à Prefeitura Municipal informações sobre o atendimento municipal de educação infantil em 2026.",
+  "resultado": "Rejeitado",
+  "totais_pdf": {
+   "presentes": 19,
+   "favoraveis": 5,
+   "contrarios": 13,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Renato Santiago": {
+    "status": "Contrário",
+    "parlamentarID": 245
+   },
+   "Claudio Apolinario": {
+    "status": "Contrário",
+    "parlamentarID": 252
+   },
+   "Roberto Chagas": {
+    "status": "Contrário",
+    "parlamentarID": 240
+   },
+   "Fabião Zagueiro": {
+    "status": "Contrário",
+    "parlamentarID": 247
+   },
+   "Roberto do Eleven": {
+    "status": "Presidente",
+    "parlamentarID": 234
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Rogério da Acasem": {
+    "status": "Contrário",
+    "parlamentarID": 249
+   },
+   "Gilson Campos": {
+    "status": "Contrário",
+    "parlamentarID": 253
+   },
+   "Senna": {
+    "status": "Contrário",
+    "parlamentarID": 254
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Lino Bispo": {
+    "status": "Contrário",
+    "parlamentarID": 45
+   },
+   "Sidney Campos": {
+    "status": "Contrário",
+    "parlamentarID": 251
+   },
+   "Marcão da Academia": {
+    "status": "Contrário",
+    "parlamentarID": 47
+   },
+   "Thomaz Henrique": {
+    "status": "Favorável",
+    "parlamentarID": 239
+   },
+   "Marcelo Garcia": {
+    "status": "Contrário",
+    "parlamentarID": 244
+   },
+   "Zé Luis": {
+    "status": "Contrário",
+    "parlamentarID": 237
+   },
+   "Milton Vieira Filho": {
+    "status": "Contrário",
+    "parlamentarID": 242
+   }
+  },
+  "sessao_id": 2657,
+  "sessao_data": "10/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2657/sessao_2657_20261111165442881_6d0ee904.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": null,
+  "assunto": "8) Requerimento nº 4220/2026 - Autoria: Ver. Sérgio Camargo Requer à Prefeitura Municipal informações sobre os apontamentos relativos às metas fiscais, à aplicação de recursos próprios no ensino e à utilização dos recursos do Fundeb constantes da notificação de alertas do Tribunal de Contas do Estado de São Paulo referente a setembro de 2026.",
+  "resultado": "Rejeitado",
+  "totais_pdf": {
+   "presentes": 19,
+   "favoraveis": 8,
+   "contrarios": 10,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Renato Santiago": {
+    "status": "Contrário",
+    "parlamentarID": 245
+   },
+   "Claudio Apolinario": {
+    "status": "Contrário",
+    "parlamentarID": 252
+   },
+   "Roberto Chagas": {
+    "status": "Favorável",
+    "parlamentarID": 240
+   },
+   "Fabião Zagueiro": {
+    "status": "Contrário",
+    "parlamentarID": 247
+   },
+   "Roberto do Eleven": {
+    "status": "Presidente",
+    "parlamentarID": 234
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Rogério da Acasem": {
+    "status": "Contrário",
+    "parlamentarID": 249
+   },
+   "Gilson Campos": {
+    "status": "Contrário",
+    "parlamentarID": 253
+   },
+   "Senna": {
+    "status": "Favorável",
+    "parlamentarID": 254
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Lino Bispo": {
+    "status": "Favorável",
+    "parlamentarID": 45
+   },
+   "Sidney Campos": {
+    "status": "Contrário",
+    "parlamentarID": 251
+   },
+   "Marcão da Academia": {
+    "status": "Contrário",
+    "parlamentarID": 47
+   },
+   "Thomaz Henrique": {
+    "status": "Favorável",
+    "parlamentarID": 239
+   },
+   "Marcelo Garcia": {
+    "status": "Contrário",
+    "parlamentarID": 244
+   },
+   "Zé Luis": {
+    "status": "Contrário",
+    "parlamentarID": 237
+   },
+   "Milton Vieira Filho": {
+    "status": "Contrário",
+    "parlamentarID": 242
+   }
+  },
+  "sessao_id": 2657,
+  "sessao_data": "10/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2657/sessao_2657_20261111165442881_6d0ee904.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": null,
+  "assunto": "9) Requerimento nº 4223/2026 - Autoria: Ver. Sérgio Camargo Requer à Prefeitura Municipal informações sobre a cobertura vacinal contra o sarampo em São José dos Campos, especialmente quanto à aplicação da segunda dose, às estratégias de busca ativa e às medidas de vigilância epidemiológica.",
+  "resultado": "Rejeitado",
+  "totais_pdf": {
+   "presentes": 19,
+   "favoraveis": 8,
+   "contrarios": 10,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Renato Santiago": {
+    "status": "Contrário",
+    "parlamentarID": 245
+   },
+   "Claudio Apolinario": {
+    "status": "Contrário",
+    "parlamentarID": 252
+   },
+   "Roberto Chagas": {
+    "status": "Favorável",
+    "parlamentarID": 240
+   },
+   "Fabião Zagueiro": {
+    "status": "Contrário",
+    "parlamentarID": 247
+   },
+   "Roberto do Eleven": {
+    "status": "Presidente",
+    "parlamentarID": 234
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Rogério da Acasem": {
+    "status": "Contrário",
+    "parlamentarID": 249
+   },
+   "Gilson Campos": {
+    "status": "Contrário",
+    "parlamentarID": 253
+   },
+   "Senna": {
+    "status": "Favorável",
+    "parlamentarID": 254
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Lino Bispo": {
+    "status": "Favorável",
+    "parlamentarID": 45
+   },
+   "Sidney Campos": {
+    "status": "Contrário",
+    "parlamentarID": 251
+   },
+   "Marcão da Academia": {
+    "status": "Contrário",
+    "parlamentarID": 47
+   },
+   "Thomaz Henrique": {
+    "status": "Favorável",
+    "parlamentarID": 239
+   },
+   "Marcelo Garcia": {
+    "status": "Contrário",
+    "parlamentarID": 244
+   },
+   "Zé Luis": {
+    "status": "Contrário",
+    "parlamentarID": 237
+   },
+   "Milton Vieira Filho": {
+    "status": "Contrário",
+    "parlamentarID": 242
+   }
+  },
+  "sessao_id": 2657,
+  "sessao_data": "10/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2657/sessao_2657_20261111165442881_6d0ee904.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": null,
+  "assunto": "10) Requerimento nº 4246/2026 - Autoria: Vers. Amélia Naomi e Juliana Fraga Requer à Prefeitura Municipal informações sobre a ausência de profissional responsável pelo controle de acesso no CEDIN Maroca Veneziani, localizado no bairro Alto da Ponte.",
+  "resultado": "Rejeitado",
+  "totais_pdf": {
+   "presentes": 19,
+   "favoraveis": 4,
+   "contrarios": 14,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Renato Santiago": {
+    "status": "Contrário",
+    "parlamentarID": 245
+   },
+   "Claudio Apolinario": {
+    "status": "Contrário",
+    "parlamentarID": 252
+   },
+   "Roberto Chagas": {
+    "status": "Contrário",
+    "parlamentarID": 240
+   },
+   "Fabião Zagueiro": {
+    "status": "Contrário",
+    "parlamentarID": 247
+   },
+   "Roberto do Eleven": {
+    "status": "Presidente",
+    "parlamentarID": 234
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Rogério da Acasem": {
+    "status": "Contrário",
+    "parlamentarID": 249
+   },
+   "Gilson Campos": {
+    "status": "Contrário",
+    "parlamentarID": 253
+   },
+   "Senna": {
+    "status": "Contrário",
+    "parlamentarID": 254
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Lino Bispo": {
+    "status": "Contrário",
+    "parlamentarID": 45
+   },
+   "Sidney Campos": {
+    "status": "Contrário",
+    "parlamentarID": 251
+   },
+   "Marcão da Academia": {
+    "status": "Contrário",
+    "parlamentarID": 47
+   },
+   "Thomaz Henrique": {
+    "status": "Contrário",
+    "parlamentarID": 239
+   },
+   "Marcelo Garcia": {
+    "status": "Contrário",
+    "parlamentarID": 244
+   },
+   "Zé Luis": {
+    "status": "Contrário",
+    "parlamentarID": 237
+   },
+   "Milton Vieira Filho": {
+    "status": "Contrário",
+    "parlamentarID": 242
+   }
+  },
+  "sessao_id": 2657,
+  "sessao_data": "10/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2657/sessao_2657_20261111165442881_6d0ee904.pdf?identificador=30003A005300",
+  "conferencia": "ok"
+ },
+ {
+  "processo": null,
+  "assunto": "11) Votação em Bloco dos demais itens constantes da Pauta da 62ª Sessão Ordinária.",
+  "resultado": "Aprovados por unanimidade",
+  "totais_pdf": {
+   "presentes": 19,
+   "favoraveis": 18,
+   "contrarios": 0,
+   "abstencoes": 0
+  },
+  "secreta": false,
+  "votos": {
+   "Carlos Abranches": {
+    "status": "Favorável",
+    "parlamentarID": 250
+   },
+   "Renato Santiago": {
+    "status": "Favorável",
+    "parlamentarID": 245
+   },
+   "Claudio Apolinario": {
+    "status": "Favorável",
+    "parlamentarID": 252
+   },
+   "Roberto Chagas": {
+    "status": "Favorável",
+    "parlamentarID": 240
+   },
+   "Fabião Zagueiro": {
+    "status": "Favorável",
+    "parlamentarID": 247
+   },
+   "Roberto do Eleven": {
+    "status": "Presidente",
+    "parlamentarID": 234
+   },
+   "Fernando Petiti": {
+    "status": "Favorável",
+    "parlamentarID": 40
+   },
+   "Rogério da Acasem": {
+    "status": "Favorável",
+    "parlamentarID": 249
+   },
+   "Gilson Campos": {
+    "status": "Favorável",
+    "parlamentarID": 253
+   },
+   "Senna": {
+    "status": "Favorável",
+    "parlamentarID": 254
+   },
+   "Juliana Fraga": {
+    "status": "Favorável",
+    "parlamentarID": 43
+   },
+   "Sérgio Camargo": {
+    "status": "Favorável",
+    "parlamentarID": 52
+   },
+   "Lino Bispo": {
+    "status": "Favorável",
+    "parlamentarID": 45
+   },
+   "Sidney Campos": {
+    "status": "Favorável",
+    "parlamentarID": 251
+   },
+   "Marcão da Academia": {
+    "status": "Favorável",
+    "parlamentarID": 47
+   },
+   "Thomaz Henrique": {
+    "status": "Favorável",
+    "parlamentarID": 239
+   },
+   "Marcelo Garcia": {
+    "status": "Favorável",
+    "parlamentarID": 244
+   },
+   "Zé Luis": {
+    "status": "Favorável",
+    "parlamentarID": 237
+   },
+   "Milton Vieira Filho": {
+    "status": "Favorável",
+    "parlamentarID": 242
+   }
+  },
+  "sessao_id": 2657,
+  "sessao_data": "10/11/2026",
+  "pdf": "https://camarasempapel.camarasjc.sp.gov.br/Arquivo/Documents/SES/2657/sessao_2657_20261111165442881_6d0ee904.pdf?identificador=30003A005300",
   "conferencia": "ok"
  }
 ]
